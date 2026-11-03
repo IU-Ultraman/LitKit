@@ -1,0 +1,13 @@
+{
+ "pmid": "42605139",
+ "source": "pubmed_publication_type",
+ "designs": [
+  "systematic_review",
+  "meta_analysis"
+ ],
+ "study_design_codes": [],
+ "evidence_settings": [],
+ "quote": "Systematic Review; Meta-Analysis",
+ "rationale": "PubMed publication type",
+ "problems": []
+}

@@ -1,0 +1,30 @@
+{
+  "form_id": "example-form",
+  "version": 1,
+  "status": "confirmed",
+  "fields": [
+    {
+      "name": "causal_method",
+      "label": "",
+      "description": "Causal inference method used",
+      "type": "category",
+      "categories": [
+        "target trial emulation",
+        "propensity score",
+        "causal discovery",
+        "other"
+      ],
+      "required": false,
+      "cardinality": "one"
+    },
+    {
+      "name": "data_source",
+      "label": "",
+      "description": "Type of health data analysed",
+      "type": "text",
+      "categories": [],
+      "required": false,
+      "cardinality": "one"
+    }
+  ]
+}

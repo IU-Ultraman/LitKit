@@ -1,0 +1,12 @@
+[
+  {"pmid": "1001", "doi": "10.1/a", "title": "Adult cohort biobank", "year": 2024,
+   "journal": "Nature", "abstract": "A cohort of 50000 adults..."},
+  {"pmid": "1002", "doi": "10.1/b", "title": "Pediatric registry", "year": 2023,
+   "journal": "JAMA", "abstract": "A registry of 5000 children..."},
+  {"pmid": "1003", "doi": "10.1/c", "title": "Editorial on biobanks", "year": 2025,
+   "journal": "Lancet", "abstract": "We argue that biobanks..."},
+  {"pmid": "1004", "doi": "10.1/d", "title": "Genomic study of adults", "year": 2024,
+   "journal": "Cell", "abstract": "Sequencing 100000 adult samples..."},
+  {"pmid": "1005", "doi": "10.1/e", "title": "Mixed-age cohort", "year": 2023,
+   "journal": "BMJ", "abstract": "Adults and adolescents recruited..."}
+]

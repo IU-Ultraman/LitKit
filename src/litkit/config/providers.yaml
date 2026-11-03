@@ -1,0 +1,10 @@
+# Provider settings shared by all models of a provider. Credentials come from
+# environment variables only (never stored here).
+providers:
+  openrouter:
+    base_url: https://openrouter.ai/api/v1
+    api_key_env: OPENROUTER_API_KEY
+    # OpenRouter returns per-call cost when usage accounting is requested.
+    extra_body:
+      usage:
+        include: true

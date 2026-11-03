@@ -1,0 +1,31 @@
+[project]
+name = "litkit"
+version = "0.1.0"
+description = "Shared modules for literature review pipelines: search & preparation, classification, extraction, normalization"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "httpx>=0.28.1",
+    "pydantic>=2.5",
+    "python-dotenv>=1.2.4",
+    "pyyaml>=6.0.3",
+]
+
+[dependency-groups]
+dev = ["pytest>=8.0", "ruff>=0.4"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.ruff]
+line-length = 110
+target-version = "py311"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff.lint.per-file-ignores]
+# Pydantic copies field defaults per instance; ruff only recognises direct BaseModel
+# subclasses, not models built on Extensible.
+"src/litkit/schemas/*" = ["RUF012"]

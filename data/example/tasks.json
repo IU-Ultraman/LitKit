@@ -1,0 +1,78 @@
+[
+  {
+    "task_id": "abstract-screening",
+    "input": "abstract",
+    "instructions": "How are large language models used for causal inference on observational health data?",
+    "labels": [
+      "include",
+      "exclude",
+      "unsure"
+    ],
+    "multi_label": false,
+    "vocabulary": null,
+    "label_names": {},
+    "criteria": [
+      {
+        "id": "I1",
+        "kind": "inclusion",
+        "text": "Uses a large language model."
+      },
+      {
+        "id": "I2",
+        "kind": "inclusion",
+        "text": "Addresses a causal question (effect estimation or causal discovery)."
+      },
+      {
+        "id": "E1",
+        "kind": "exclusion",
+        "text": "Does not use health or clinical data."
+      },
+      {
+        "id": "E2",
+        "kind": "exclusion",
+        "text": "Not a primary study (review, editorial, protocol)."
+      }
+    ],
+    "abstain_label": "unsure",
+    "reasons_required_for": []
+  },
+  {
+    "task_id": "fulltext-screening",
+    "input": "fulltext",
+    "instructions": "How are large language models used for causal inference on observational health data?",
+    "labels": [
+      "include",
+      "exclude",
+      "unsure"
+    ],
+    "multi_label": false,
+    "vocabulary": null,
+    "label_names": {},
+    "criteria": [
+      {
+        "id": "I1",
+        "kind": "inclusion",
+        "text": "Uses a large language model."
+      },
+      {
+        "id": "I2",
+        "kind": "inclusion",
+        "text": "Addresses a causal question (effect estimation or causal discovery)."
+      },
+      {
+        "id": "E1",
+        "kind": "exclusion",
+        "text": "Does not use health or clinical data."
+      },
+      {
+        "id": "E2",
+        "kind": "exclusion",
+        "text": "Not a primary study (review, editorial, protocol)."
+      }
+    ],
+    "abstain_label": "unsure",
+    "reasons_required_for": [
+      "exclude"
+    ]
+  }
+]

@@ -1,0 +1,2831 @@
+{
+ "doc_id": "PMID:42605139",
+ "pmid": "42605139",
+ "pmcid": "PMC13478553",
+ "doi": "10.1002/brb3.71643",
+ "scope": "fulltext",
+ "source": {
+  "route": "pmc_oai",
+  "licence": "https://creativecommons.org/licenses/by/4.0/This is an open access article under the terms of the http://creativecommons.org/licenses/by/4.0/ License, which permits use, distribution and reproduction ",
+  "retrieved": "2026-10-24"
+ },
+ "title": "Gantenerumab for Early Alzheimer's Disease: An Updated Systematic Review and Meta‐Analysis",
+ "text": "Gantenerumab for Early Alzheimer's Disease: An Updated Systematic Review and Meta‐Analysis\n\nIntroduction: Alzheimer's disease (AD) is a progressive neurodegenerative disorder with limited treatment options. Gantenerumab, a β‐amyloid–targeting monoclonal antibody, has shown mixed clinical results. With new trial data available, this updated systematic review and meta‐analysis re‐evaluates its efficacy and safety in early AD.\n\nMethods: Registered on PROSPERO (CRD420251082463) under PRISMA guidelines, we searched PubMed, Cochrane Library, and Google Scholar from inception to October 2025 for randomized trials in early AD comparing gantenerumab with placebo. A random‐effects model assessed pooled outcomes with heterogeneity (I 2) and sensitivity analyses. Additionally, meta‐regression and certainty of evidence using Gradepro were performed. Risk of bias was evaluated using the Cochrane tool. An Institutional Review Committee (IRC) and its Ethical Review Board (ERB) approval was not required.\n\nResults: Six trials (3103 participants: 1718 gantenerumab; 1385 placebo) were included. Gantenerumab showed no significant effect on CDR‐SB (MD = −0.07; 95% CI: −0.34–0.20; p = 0.62; I 2 = 16%) but produced small improvements in FAQ (MD = −0.73; 95% CI: −1.30 to −0.17; p = 0.01; I 2 = 0%) and Amyloid‐PET score (MD = −45.67; 95% CI: −88.09 to −3.24; p = 0.03; I 2 = 99%). While significant statistical improvement was seen in the ADAS‐Cog13 score (MD = −0.95; 95% CI: −1.76 to −0.13; p = 0.02; I 2 = 0%), the effect sizes for both FAQ and ADAS‐Cog13 fell below established MCID thresholds. MMSE and ADCS‐ADL showed no significant differences. Safety analysis revealed higher risks of ARIA‐E (RR = 5.51), ARIA‐H (RR = 1.73), and injection site reactions (RR = 2.15), with no differences in other adverse events.\n\nConclusion: Gantenerumab significantly reduces amyloid and statistically improves select functional (FAQ) and cognitive (ADAS‐Cog13) measures in early AD; however, these changes remain below accepted MCID thresholds, indicating a lack of true clinical meaningfulness. Combined with its failure to enhance global cognition and an increased ARIA risk, routine clinical use is not supported.\n\nAlzheimer's disease (AD), a chronic, progressive neurodegenerative disorder, is one of the major healthcare challenges of this century (Zheng and Wang 2025). It is a leading cause of dementia globally. According to estimates, by the Year 2050 the number of patients will increase to about 152 million, the greatest rise being projected to occur in developing nations (Janoutová et al. 2021). Individuals with AD experience gradual changes like social withdrawal, anxiety, depression, and disturbed sleep patterns. As the condition progresses, it leads to significant loss of independence and quality of life, thereby posing an important public health concern (Knopman et al. 2021). Despite extensive research, there remains no cure for AD (Office of the Commissioner 2024).\n\nThe pathophysiology of AD is driven by a complex cascade of cellular and molecular events that starts several years before the onset of clinical symptoms. Fundamental to this process is the accumulation of β‐amyloid (Aβ) in the extracellular space, forming plaques, and the intracellular aggregation of hyper‐phosphorylated tau into neurofibrillary tangles (NFTs). These changes are coupled with synaptic dysfunction, neuronal loss, and reactive gliosis, leading to progressive neurodegeneration (Jucker and Walker 2023; Yarns et al. 2022). Early changes, such as elevated tau protein in cerebrospinal fluid (CSF) and reduced glucose metabolism in the posterior cingulate cortex, can be detected during the preclinical phase (Sperling et al. 2011). It is generally acknowledged that once an individual enters the earliest stage of this cascade, they are prone to develop symptomatic AD if they survive long enough. Therefore, delaying or halting disease progression in its initial phase remains a primary goal of therapy (Jack et al. 2012; Gauthier 2005). However, treating individuals with no apparent symptoms also raises ethical concerns, particularly regarding the long‐term safety of investigational therapies (Sperling et al. 2012).\n\nOver the years, several drugs have been investigated to prevent or slow the progression of Alzheimer's by targeting Aβ. Early trials of monoclonal antibodies such as solanezumab and bapineuzumab in patients with mild‐to‐moderate AD failed to demonstrate meaningful clinical benefits (Salloway et al. 2014; Doody et al. 2014; Vandenberghe et al. 2016). More recently, interest has shifted to newer anti‐Aβ monoclonal antibodies, and phase III trials are being conducted for donanemab, lecanemab, and gantenerumab, aiming to modify disease progression by targeting various forms of Aβ aggregates (Boxer and Sperling 2023; van Dyck et al. 2023). Gantenerumab, a fully human IgG1 monoclonal antibody administered subcutaneously, has shown promise in targeting aggregated Aβ forms—oligomers, fibrils, and plaques—through microglia‐mediated phagocytosis (Bohrmann et al. 2012). It also facilitates Aβ disaggregation and enhances immune recognition, presenting a comprehensive approach to Aβ clearance. While gantenerumab has demonstrated consistent effects on amyloid biomarkers and neurodegeneration, its impact on clinically meaningful cognitive and functional outcomes remains uncertain (Bateman et al. 2022).\n\nA prior systematic review and meta‐analysis published in 2024 by De Almeida et al. (2024) synthesized evidence from four randomized trials and concluded that gantenerumab did not demonstrate meaningful clinical efficacy and was associated with safety concerns in early AD. However, since then, a number of significant phase III randomized controlled trials (RCTs), including the GRADUATE I and II trials, have reported additional safety and efficacy data, thereby increasing the body of available evidence. An updated review is therefore required to determine whether the expanded evidence influences earlier conclusions regarding the therapeutic value of gantenerumab as the newer trials included larger populations and updated dosing regimens, focusing on clinically relevant endpoints.\n\nImportantly, interpretation of treatment effects in AD requires consideration of minimal clinically important differences (MCIDs), as statistically significant changes may not translate into clinically meaningful benefit. Prior studies suggest that changes on the order of approximately 0.5–1.0 points for the Clinical Dementia Rating–Sum of Boxes (CDR‐SB) and 3–4 points for the Alzheimer's Disease Assessment Scale–Cognitive Subscale (ADAS‐Cog13) are generally considered clinically meaningful, with similar considerations applying to functional measures such as the Functional Activities Questionnaire (FAQ) and Alzheimer's Disease Cooperative Study–Activities of Daily Living (ADCS‐ADL) (Andrews et al. 2019). Without contextualizing effect sizes against these benchmarks, the clinical relevance of observed differences remains difficult to assess.\n\nAccordingly, the objective of the present systematic review and meta‐analysis is to re‐evaluate the efficacy and safety of gantenerumab in early AD using the most up‐to‐date randomized evidence. The primary outcomes are changes in global cognition and function, assessed by the CDR‐SB and FAQ, as well as amyloid burden measured by amyloid positron emission tomography (Amyloid‐PET). Secondary outcomes include additional cognitive and functional measures such as ADAS‐Cog13, Mini‐Mental State Examination (MMSE), and ADCS‐ADL. Safety outcomes, with particular emphasis on amyloid‐related imaging abnormalities: Vasogenic edema (ARIA‐E) and hemosiderin (ARIA‐H), are evaluated to characterize the risk profile of gantenerumab. By integrating newly available data and interpreting results in relation to established MCID thresholds, this study aims to clarify the clinical significance of gantenerumab's effects in early AD.\n\nA systematic review and meta‐analysis was conducted in accordance with the Preferred Reporting Items for Systematic Reviews and Meta‐Analysis (PRISMA) guidelines (Liberati et al. 2009). The prescribed procedures for this study have been formally documented and registered in the PROSPERO (International Prospective Register of Systematic Reviews) database, with the protocol number designated as CRD420251082463.\n\nWe extensively searched core databases, including PubMed and the Cochrane Library, for relevant literature published from inception up till October 2025. Additionally, Google Scholar was searched as a supplementary source to capture gray literature and ensure comprehensive coverage. To ensure search reproducibility despite Google Scholar's dynamic ranking algorithms, this search was executed on a single day (October 24, 2025), sorted by relevance, and restricted to screening the first 200 hits, which yielded 189 unique records for initial evaluation. Additional trials were searched through ClinicalTrials.gov and Medrxiv.org. Target search terms included keywords and medical subject headings (MeSH) where applicable, such as “Alzheimer's Disease,” “Alzheimer's Dementia,” “Early Onset Alzheimer's Disease,” “asymptomatic,” and “gantenerumab.”\n\nWhere accessible, each database's restricted vocabulary was used in searches along with free‐text words, which were tailored to each data library individually. Boolean operators “AND” were used to combine different concept groups, while “OR” was used to include synonyms within the same concept group. The articles published in English were considered. Furthermore, articles from the reference citations were further evaluated to ensure more qualifying results.\n\nThe articles were selected based on PICOS (participants, intervention, comparison, outcomes, and study design) concept. The duplicates were identified and removed using Endnote X7 (Clarivate Analytics, Thomson Reuters Corporation). Studies were selected according to the following inclusion criteria: (1) Patients diagnosed with early‐stage AD. This includes patients with Mild Cognitive Impairment (MCI) or mild dementia due to AD, defined by the National Institute on Aging‐Alzheimer's Association (NIA‐AA) core clinical criteria for probable AD dementia or prodromal AD, and confirmed by evidence of cerebral beta‐amyloid pathology via CSF or Amyloid‐PET scan (Sperling et al. 2011). (2) The studies evaluating the efficacy of gantenerumab, (3) studies reporting at least one outcome of interest, and (4) studies using placebo as control group. Studies using multidrug therapy or with no outcome of interest, letters, conference papers, and case reports were excluded. The details of the research and selection procedure are depicted in the PRISMA flowchart (Figure 1).\n\nTwo authors independently extracted data from the included articles, capturing author names, publication years, participant numbers, mean ages, and sex distribution. For missing or unclear data, corresponding authors were contacted through email. The primary outcomes were CDR‐SB, FAQ, and Amyloid‐PET score. The secondary outcomes include MMSE score, ADCS‐ADL score, and ADAS‐Cog13 score. Safety outcomes—including ARIA‐E, ARIA‐H, headache, falls, injection site events, back pain, diarrhea, dizziness, urinary tract infections (UTIs), and nasopharyngitis—were also analyzed.\n\nAll statistical analysis was conducted using RevMan (version 5.4.1). OpenMeta [Analyst] (version 5.26.14) was used for meta‐regression analyses. Dichotomous outcomes were reported as Mantel–Haenszel risk ratios (RRs), while continuous data were presented as mean differences (MDs) with 95% confidence intervals (CIs), using the inverse variance method. A random effects model was applied throughout due to expected variability among studies. Statistical significance was set at a p value of < 0.05, and findings are illustrated using forest plots. Heterogeneity was evaluated using Higgins’ I 2 statistic, with values of 25%–50% considered mild, 50%–75% moderate, and over 75% as substantial. The risk of bias was assessed independently by two authors using the Revised Cochrane risk‐of‐bias tool for randomized trials (ROB 2) (Sterne et al. 2019). Additionally, the quality of evidence of each outcome was assessed using GRADEpro (McMaster University, Evidence Prime Inc. 2024). Disagreements were resolved through discussion among the research team to ensure consensus.\n\nPotential publication bias was visually evaluated by constructing funnel plots for the outcomes containing the maximum number of trials, specifically the primary endpoint (CDR‐SB score; n = 5 trials) and the key secondary cognitive endpoint (ADAS‐Cog13 score; n = 5 trials). Due to the limited number of component trials (n < 10), these plots were primarily interpreted qualitatively alongside a rigorous evaluation of database and trial registry search outputs, accounting for the low statistical power inherent to asymmetry assessments in small datasets. Further, to assess the robustness of the findings and assess heterogeneity, a leave‐one‐out sensitivity analysis was conducted (Higgins and Thompson 2002). This involved sequentially excluding each study from the meta‐analysis to observe its impact on heterogeneity (I 2) and the pooled effect estimate.\n\nAs outlined in the PRISMA flow diagram (Figure 1), the initial database search identified 379 records. Following the removal of duplicates and screening by title and abstract, 28 articles were selected for full‐text review. Following detailed evaluation, 26 studies were excluded for reasons such as inappropriate study design (e.g., reviews and case reports), lack of placebo control, non‐AD populations, or insufficient data for extraction. Ultimately, six studies met the inclusion criteria, encompassing a total of 3103 participants. Among them, 1718 individuals received subcutaneous gantenerumab, while 1385 were assigned to placebo groups. All included participants were diagnosed with either early‐stage or prodromal AD.\n\nOf the six included studies, one (DIAN‐TU) enrolled participants with either prodromal or mild AD, while all the remaining trials included only patients with mild disease. For the purpose of this meta‐analysis, only the data corresponding to participants with mild AD from the DIAN‐TU study were extracted and analyzed, ensuring homogeneity across the included studies. This approach minimized clinical heterogeneity and allowed for a more accurate comparison of gantenerumab efficacy and safety within a uniform disease stage. Key baseline characteristics from the included studies are summarized in Table 1.\n\nTABLE 1 Baseline characteristics of included studies.\n\n| No. patients (N) | Mean age, years (mean ± SD) | Female sex (N) (%) | Mean CDR‐SB (mean ± SD) | Mean MMSE (mean ± SD)\n\nStudy, year | Gantenerumab | Placebo | Gantenerumab | Placebo | Gantenerumab | Placebo | Gantenerumab | Placebo | Gantenerumab | Placebo\n\nDIAN‐TU et al. 2021 | 52 | 40 | 46.0 ± 10.8 | 44.2 ± 9.6 | 21 (40) | 22 (55) | 1.33 ± 2.08 | 1.43 ± 1.87 | 27.10 ± 3.45 | 26.68 ± 3.97\n\nGRADUATE I et al. 2023 | 499 | 485 | 71.1 ± 7.9 | 72.1 ± 7.8 | 290 (58.1) | 255 (52.6) | 3.71 ± 1.67 | 3.71 ± 1.57 | 23.5 ± 3.3 | 23.6 ± 3.0\n\nGRADUATE II et al. 2023 | 498 | 477 | 71.6 ± 7.8 | 71.8 ± 7.4 | 288 (57.8) | 285 (59.7) | 3.67 ± 1.61 | 3.52 ± 1.54 | 23.6 ± 3.1 | 23.8 ± 3.2\n\nSCarlet RoAD et al. 2017 | Low Dose: 271 High Dose: 260 | 266 | Low Dose: 70.3 ± 7.0 High Dose: 71.3 ± 7.1 | 69.5 ± 7.5 | NA | NA | Low Dose: 2.2 ± 1.0 High Dose: 2.0 ± 0.9 | 2.1 ± 1.0 | Low Dose: 25.7 ± 2.3 High Dose: 25.7 ± 2.2 | 25.7 ± 2.1\n\nAsada et al. 2025 | Low dose: 17 High dose: 34 | 16 | Low dose: 74.1 ± 5.3 High dose: 71.3 ± 7.7 | 72.3 ± 8.0 | Low dose: 12 (70.6) High dose: 19 (55.9) | 12 (75.0) | Low dose: 3.47 ± 1.66 High dose: 3.43 ± 1.05 | 2.78 ± 1.09 | Low dose: 23.4 ± 3.5 High dose: 23.2 ± 3.0 | 23.8 ± 2.7\n\nNeve et al. 2024 | 108 | 117 | 71.0 ± 9.3 | 71.8 ± 8.1 | 61 (56.5) | 69 (59.0) | 5.66 ± 2.68 | 5.86 ± 2.87 | 19.56 ± 4.79 | 19.78 ± 5.21\n\nThe risk of bias analysis of all included studies is demonstrated in Figure S1. Four of the six included RCTs (DIAN‐TU 2021, GRADUATE I 2023, GRADUATE II 2023, SCarlet RoAD 2017) were rated low risk across all RoB 2 domains. Asada et al. (2025) showed high risk in randomization and low risk for other domains. Neve et al. (2024) showed high risk for missing outcome data along with some concerns in the randomization process. Thus, 67% of trials were low risk overall, while 33% carried significant bias in key domains, warranting caution in interpreting pooled results.\n\nFor all clinical outcomes reported below, the forest plot legends display an inverted treatment direction. In these measures, negative MDs indicate less clinical deterioration, meaning values shifted to the left (negative) favor gantenerumab, not placebo.\n\nFive RCTs, including a total of 2649 participants (1345 gantenerumab; 1304 placebo), reported cognitive function using the CDR‐SB. The pooled analysis revealed no significant difference between groups (MD = −0.07; 95% CI: −0.34–0.20; p = 0.62; I 2 = 16%; Figure 2C; CDR‐SB score). Although the combined effect was slightly negative, indicating a trend toward less clinical decline with gantenerumab, this did not reach statistical significance.\n\nFunctional ability was evaluated using the FAQ score in three studies comprising 2485 patients (1257 gantenerumab; 1228 placebo). A small but statistically significant improvement was observed in the gantenerumab group compared to placebo (MD = −0.73; 95% CI: −1.30 to −0.17; p = 0.01; I 2 = 0%; Figure 2A; FAQ score). As lower FAQ scores reflect better functional performance, the negative MD favors gantenerumab. However, this absolute difference of −0.73 points falls below accepted real‐world MCID benchmarks for functional independence, indicating that this statistical significance may not translate into perceptible day‐to‐day benefits for patients.\n\nChanges in brain amyloid burden were reported in four studies involving 280 participants. The analysis demonstrated a significant reduction in amyloid levels with gantenerumab compared to placebo (MD = −45.67; 95% CI: −88.09 to −3.24; p = 0.03; I 2 = 99%; Figure 2B; Amyloid‐PET score). The strong negative direction of effect indicates a clear amyloid‐lowering trend for gantenerumab; however, the extreme statistical heterogeneity (I 2 = 99%) demands an exceptionally cautious interpretation, signaling that the absolute magnitude and velocity of plaque clearance vary profoundly across individual trials and cannot be generalized as a uniform effect size.\n\nAs noted, in all secondary outcomes, negative MD values indicate a greater benefit of gantenerumab due to less decline or improvement in the respective domains.\n\nAmong secondary cognitive measures, the MMSE score, reported in three studies, showed no significant difference between groups (MD = −0.24; 95% CI: −1.25–0.78; p = 0.65; I 2 = 24%; Figure 3C; MMSE score). Similarly, no significant difference was found in functional status using the ADCS‐ADL across four studies (MD = 0.72; 95% CI: −0.45–1.89; p = 0.23; I 2 = 0%; Figure 3A; ADCS‐ADL score). A small but statistically significant cognitive benefit was observed in the ADAS‐Cog13 based on five studies (MD = −0.95; 95% CI: −1.76 to −0.13; p = 0.02; I 2 = 0%; Figure 3B; ADAS‐Cog13 score). Crucially, this absolute MD (−0.95 points) is substantially lower than the widely accepted MCID threshold of 3–4 points for the ADAS‐Cog13 subscale, demonstrating that this isolated cognitive statistical advantage lacks actual clinical relevance.\n\nIn comparison with placebo, the occurrence of ARIA‐E and ARIA‐H was both significantly higher in the gantenerumab group. For ARIA‐E (RR: 5.51; 95% CI: 1.72–17.62; p = 0.004; I 2 = 92%; Figure 4B; ARIA‐E). For ARIA‐H (RR: 1.73; 95% CI: 1.47–2.05; p < 0.00001; I 2 = 0%; Figure 4A; ARIA‐H). These findings confirm that gantenerumab is associated with a significantly increased risk of both ARIA‐E and ARIA‐H, with a notably higher effect size observed for ARIA‐E. The low heterogeneity for ARIA‐H supports consistency across included studies. In contrast, the substantial heterogeneity for ARIA‐E (I 2 = 92%) necessitates a cautious interpretation; while the risk is consistently and significantly elevated across the board, the wide variation in RRs indicates that the precise likelihood of developing vasogenic edema is highly volatile and likely dependent on cohort‐specific factors rather than representing a fixed, predictable universal risk.\n\nA total of eight specific adverse events were assessed to evaluate the safety of gantenerumab compared to placebo. A statistically significant difference was observed only for injection site reactions, which were more frequent in the gantenerumab group (RR = 2.15; 95% CI: 1.34–3.46; p = 0.002; I 2 = 82%; Figure 5A; injection site reactions). This suggests more than a twofold increased risk, though substantial heterogeneity was present, indicating variability across studies that may reflect differences in dose, duration, or patient populations.\n\nNo statistically significant differences were observed for any of the remaining adverse events. Headache occurred at similar rates between groups (RR = 1.09; 95% CI: 0.91–1.30; p = 0.36; I 2 = 0%; Figure 5B; headache), as did back pain (RR = 0.97; 95% CI: 0.74–1.28; p = 0.85; I 2 = 0%; Figure 5C; back pain), fall (RR = 1.03; 95% CI: 0.84–1.25; p = 0.79; I 2 = 1%; Figure 5D; fall), dizziness (RR = 1.06; 95% CI: 0.83–1.36; p = 0.64; I 2 = 0%; Figure 5E; dizziness), diarrhea (RR = 1.08; 95% CI: 0.84–1.38; p = 0.55; I 2 = 0%; Figure 5F; diarrhea), UTIs (RR = 0.93; 95% CI: 0.72–1.20; p = 0.58; I 2 = 0%; Figure 5G; UTIs), and nasopharyngitis (RR = 1.13; 95% CI: 0.91–1.41; p = 0.28; I 2 = 0%; Figure 5H; nasopharyngitis). Although some events, such as nasopharyngitis and dizziness, were numerically higher in the gantenerumab group, none reached statistical significance. Across all non‐significant outcomes, the 95% CIs crossed the line of no effect, and heterogeneity was negligible.\n\nIn a random‐effects meta‐regression using baseline CDR‐SB score as a continuous moderator, higher CDR‐SB was associated with significantly lower odds of ARIA‐E (log‐odds = –0.67, SE = 0.22; 95% CI [–1.24, –0.10]; Z = –3.03; p = 0.002; Figure 6A). By contrast, baseline CDR‐SB showed a small, non‐significant negative relationship with the odds of ARIA‐H (log‐odds = –0.02, SE = 0.10; 95% CI [–0.28, 0.24]; Z = –0.17; p = 0.862; Figure 6B), suggesting no evidence that initial disease severity predicts ARIA‐H risk.\n\nThe original analysis demonstrated substantial heterogeneity in Amyloid‐PET score (I 2 = 99%; Figure 2B; Amyloid‐PET score). Notably, the exclusion of the study by SCarlet RoAD (2017) reduced the heterogeneity dramatically from 95% to 34%, indicating that this study was the primary contributor to the between‐study variability. In contrast, exclusion of any of the remaining three studies resulted in minimal to no change in heterogeneity, suggesting they had negligible impact on the overall variability of the results. Similarly for the safety outcome ARIA‐E and the adverse event injection site, the Neve et al. (2024) study contributed to significant heterogeneity. By excluding this study, heterogeneity reduced from 92% to 14% in ARIA‐E (Figure 7B; sensitivity analysis) and 82% to 55% in the injection site (Figure 7C; sensitivity analysis).\n\nThe certainty of evidence was predominantly moderate across efficacy outcomes as reported in Figure S3. Specifically, the evidence for changes in CDR‐SB, FAQ, ADCS‐ADL, and ADAS‐Cog13 scores and amyloid‐PET reduction was rated as moderate certainty, while MMSE was rated low certainty. Although the current findings suggest a consistent direction of benefit, the results indicate that further research may have an important impact on the estimate of effect. For safety outcomes, the certainty of evidence varied: ARIA‐H and injection site events were supported by high‐certainty evidence, reflecting robust and consistent estimates across trials. In contrast, the evidence for ARIA‐E, headache, falls, nasopharyngitis, dizziness, UTIs, back pain, and diarrhea was judged to be of moderate certainty, largely due to imprecision or variability in effect estimates. Overall, the clinical efficacy and safety outcomes are supported by moderate‐certainty evidence, warranting cautious interpretation and further confirmatory research.\n\nTo evaluate the presence of potential publication or selective reporting bias, funnel plots were generated for the primary cognitive endpoint (CDR‐SB) and the secondary cognitive endpoint showing a statistical signal (ADAS‐Cog13), each drawing from five eligible trials (Figure 8). Visual inspection of the funnel plot for the CDR‐SB score (Figure 8A) and the ADAS‐Cog13 score (Figure 8B) revealed a generally symmetric, inverted funnel distribution. In both configurations, small and large studies were dispersed relatively evenly on either side of the pooled global MD line. This symmetric clustering suggests that the overall pooled estimates are unlikely to be heavily distorted by the selective non‐publication of small‐sample negative datasets, though these visual diagnostics remain bounded by the low statistical power typical of small trial pools.\n\nThis updated meta‐analysis builds upon previous systematic evidence (De Almeida et al. 2024) by compiling data from multiple RCTs to re‐evaluate the clinical effectiveness and safety profile of gantenerumab in early‐stage AD. Our pooled findings reveal a stark therapeutic paradox: while subcutaneous gantenerumab achieves robust biological target engagement by significantly clearing cerebral amyloid plaques, this biomarker success fails to translate into widespread, clinically meaningful improvements in global cognition or daily functioning (Digma et al. 2024). Moreover, this modest clinical impact is accompanied by a pronounced increase in treatment‐limiting adverse events, particularly ARIA. Consequently, these data underscore the ongoing uncertainty surrounding the clinical utility of isolated amyloid clearance and emphasize the critical need for standardized, long‐term trials to evaluate anti‐amyloid therapies through the lens of established clinical benchmarks.\n\nThe pooled analysis of five RCTs involving 3103 participants demonstrated no statistically significant difference in global cognitive decline on the CDR‐SB between the gantenerumab and placebo groups, indicating that the drug does not meaningfully alter progression. This lack of clinical efficacy stands in sharp contrast to the drug's clear biological activity. As a fully human IgG1 antibody engineered to target aggregated Aβ fibrils and plaques, gantenerumab binds with high affinity and specificity to clear pathological deposits from the brain (Bateman et al. 2022). This biological engagement is evidenced by our pooled analysis of 280 participants across four studies showing a marked reduction in brain amyloid burden, including reductions of −66.44 and −56.46 centiloids and up to 26.8% of participants achieving amyloid‐negative status in the GRADUATE trials. Nevertheless, the massive heterogeneity (I 2 = 99%) observed in our pooled PET data introduces an element of uncertainty that requires cautious clinical interpretation, as differences in baseline plaque burden, treatment durations, and tracking methods across the literature complicate the projection of a standardized biological response.\n\nThis profound disconnect highlights the ongoing debate regarding the amyloid cascade hypothesis (Tran and Tran 2025), suggesting that clearing established plaques in isolation may be insufficient to yield robust clinical improvements once clinical symptoms manifest, potentially pointing to downstream tau pathology as the more direct driver of localized neurodegeneration and visible clinical symptoms (Bilgel et al. 2022; Villegas et al. 2021). Furthermore, while cumulative anti‐amyloid trial data showed a MD of only −0.08 for the CDR‐SB, studies examining MCIDs establish that a change of 0.5 points or greater is the minimum threshold for clinical relevance. Because the 95% CIs cross zero, the observed effects are too small to be clinically meaningful, confirming that biological target engagement did not translate into definitive global cognitive improvements.\n\nIn terms of functional outcomes, three studies assessing 2485 participants reported a small but statistically significant improvement in functional ability via the FAQ score. However, this functional signal must be interpreted cautiously. Functional decline typically progresses more slowly and variably than cognitive decline during the MCI or early dementia stages targeted by these trials, where daily living activities remain relatively preserved. Because functional decline tends to accelerate later in the disease course, the limited duration of these phase III trials may fail to fully capture meaningful longitudinal trajectories (De Almeida et al. 2024; Smith et al. 2023). This indicates that while early intervention may offer a subtle stabilizing effect, longer follow‐up is required to confirm definitive functional utility.\n\nThe secondary outcomes further reinforce this trend of constrained clinical utility. Both global cognitive screening (MMSE) and broad functional status (ADCS‐ADL) demonstrated no significant differences between the treatment and control groups, with low heterogeneity indicating high consistency across the underlying trial data. Interestingly, a small but statistically significant benefit was isolated on the ADAS‐Cog13 subscale. Rather than signaling a broader clinical breakthrough, this slight cognitive advantage likely reflects the unique sensitivity of the ADAS‐Cog13 to subtle cognitive changes that global metrics miss. Given the completely flat outcomes observed across the concurrent MMSE, CDR‐SB, and ADCS‐ADL scales, the real‐world impact of this minor shift on a patient's daily quality of life and independent daily functioning remains highly limited.\n\nARIA‐E and ARIA‐H represent major safety concerns consistently identified in the MRI‐monitored cohorts. The meta‐analysis revealed a more than fivefold increase in the risk of ARIA‐E compared to placebo. Mechanistically, this vasogenic edema is driven by temporarily increased vascular permeability occurring when gantenerumab interacts with pre‐existing Aβ deposits within cerebral blood vessel walls (Salloway et al. 2024; Agarwal et al. 2023). This disruption occurs because AD patients have baseline amyloid deposition in vessel walls, which disrupts smooth muscle cell integrity and compromises vascular structure (Agarwal et al. 2023; Prior et al. 1996). This interaction triggers an enhanced mobilization of Aβ that causes transient increases in vascular permeability (Salloway et al. 2024; Agarwal et al. 2023) and overwhelms the perivascular drainage system—the brain's primary route for clearing interstitial fluid and soluble proteins like Aβ (Hawkes et al. 2014; Weller et al. 2008). Consequently, proteinaceous fluid extravasates into the brain parenchyma and sulci, manifesting as vasogenic edema (Hawkes et al. 2014; Ullah and Lee 2023). This process is further exacerbated because gantenerumab activates microglia through Fc gamma receptor‐mediated phagocytosis of Aβ (Bateman et al. 2022; Piazza et al. 2022), releasing pro‐inflammatory mediators that compromise blood‐brain barrier (BBB) integrity in regions showing spatial co‐localization with microglial activation (Piazza et al. 2022).\n\nSimilarly, gantenerumab was associated with a highly consistent, significant increase in ARIA‐H events across trials. This risk stems from the physical disruption of structurally compromised vessel walls affected by pre‐existing cerebral amyloid angiopathy (CAA), where smooth muscle cells are replaced with amyloid deposits (Prior et al. 1996; Biffi and Greenberg 2011). These vessels are particularly susceptible to rupture when subjected to amyloid clearance stress (Agarwal et al. 2023; Chantran et al. 2019), allowing blood products to leak into the brain parenchyma via dose‐dependent BBB disruption (Pardridge 2020; Pedder et al. 2025), and a mechanism that parallels the linear relationship observed between plaque reduction and ARIA‐E in clinical trials (Pardridge 2020). Crucially, the high heterogeneity (I 2 = 92%) found in our pooled ARIA‐E safety data underscores the need for a highly cautious clinical interpretation. It indicates that the incidence of vasogenic edema fluctuates drastically between different study populations, heavily influenced by trial‐specific parameters such as explicit dosing protocols, titration schedules, or baseline patient vulnerabilities.\n\nBeyond microvascular changes, treated patients experienced a significant, twofold increased risk of local injection site reactions. Conversely, broad systemic adverse events, including falls, nasopharyngitis, dizziness, back pain, diarrhea, and UTIs, occurred at statistically equivalent rates between the groups. While headache was reported frequently, its primary cause in these patients is localized neuro‐inflammation triggered by the antibody's mechanism of action (Bateman et al. 2023; Salloway et al. 2024). This chronic inflammatory state may affect overall immune function, potentially reducing resistance to opportunistic pathogens and causing upper respiratory or UTIs (Uettwiller et al. 2011). This confirms that gantenerumab's safety complications are predominantly “on‐target” phenomena tied directly to its intended perivascular amyloid‐clearing mechanisms rather than off‐target toxicities, highlighting the absolute necessity of rigorous patient screening and risk‐benefit monitoring in practice.\n\nThe findings of this updated meta‐analysis highlight critical considerations for the clinical use of gantenerumab in patients with AD. Rather than supporting routine or universal administration, these data dictate that any potential clinical application must rely on highly meticulous patient selection and specialized institutional infrastructure. Because the observed therapeutic benefits are modest and restricted to specific cognitive and functional endpoints, clinicians must carefully manage caregiver and patient expectations, emphasizing that the treatment may only subtly decelerate, rather than halt or reverse, symptom progression. More importantly, the high incidence of ARIA requires strict real‐world safety management protocols, including mandatory baseline genetic testing for ApoE ε4 status, careful exclusion of patients with advanced pre‐existing CAA, and structured serial MRI monitoring during the initial titration phases to identify and manage asymptomatic vasogenic edema or microhemorrhages before they progress to severe clinical events. This suggests that, based on current available clinical trial data, a clear therapeutic role for gantenerumab as a routine agent in early AD remains to be fully established. Clinicians should carefully weigh these limitations and potential risks when considering treatment options for patients with early AD.\n\nThis meta‐analysis is bounded by several limitations inherent to the original trial designs. Because data were analyzed at the trial level, individual balance among baseline characteristics could not be verified, and critical baseline parameters, specifically Expanded Disability Status Scale (EDSS) scores and total centiloid reductions, were completely absent. Furthermore, the included trials administered variable doses of gantenerumab without a paired subgroup analysis, presenting a potential confounding factor. This methodological divergence across the primary literature heavily drives the high statistical heterogeneity observed in both our amyloid‐PET (I 2 = 99%) and ARIA‐E (I 2 = 92%) datasets, which inherently limits our ability to draw a single, definitive clinical conclusion and reinforces the need for a more cautious interpretation of these specific pooled estimates. Missing or unpublished CDR‐SB data in the DIAN‐TU 2021 study restricted the pooled analysis.\n\nFurthermore, while a publication bias assessment was successfully executed via funnel plot modeling for the CDR‐SB and ADAS‐Cog13 scores, these configurations are structurally constrained by the small total pool of eligible trials (n = 5 per outcome). Consequently, the low statistical power of asymmetry assessments means that localized selective reporting or unpublished small‐scale pilot registries cannot be entirely ruled out by visual diagnostics alone. Furthermore, while the inclusion of Google Scholar enhanced our search coverage for gray literature, its inherently fluid search algorithms may present minor challenges for long‐term replication, which we mitigated by enforcing strict screening thresholds. Additionally, the distinctive incidence of ARIA and injection site reactions introduces a high risk of functional unblinding, which could introduce bias into subjective cognitive and functional ratings by caregivers and clinicians. Finally, while the SCarlet RoAD study was terminated early, its primary endpoints failed to achieve statistical significance across all clinical tests after 2 years of evaluation, necessitating cautious interpretation. Future research must incorporate long‐term observational registries and subgroup analyses comparing explicit dosing regimens to clarify dose‐dependent safety boundaries and determine if prolonged amyloid clearance eventually yields meaningful cognitive benefits.\n\nBalanced against these limitations, the study possesses clear methodological strengths that enhance the reliability of its findings. Restricting the inclusion criteria exclusively to RCTs ensures high‐quality evidence and minimizes confounding bias. The integration of advanced biomarkers, such as amyloid‐PET neuroimaging and cerebrospinal fluid assays (Aβ42, total tau, and phosphorylated tau), provides objective, verifiable evidence of biological target engagement. Finally, pooling data across multiple trials drastically enhance the statistical power required to detect subtle treatment effects and safety signals, while the high level of structural alignment and low heterogeneity across the included studies ensures a highly consistent and powerful synthesis of the existing global evidence base.\n\nAlthough gantenerumab demonstrates biological target engagement by removing cerebral amyloid, the high statistical heterogeneity underlying both plaque clearance and ARIA‐E incidence mandates a highly cautious interpretation of its broader clinical profile. Its statistically significant benefits on individual functional (FAQ) and cognitive (ADAS‐Cog13) parameters remain consistently below accepted MCID thresholds. This clear gap confirms that minor statistical shifts do not scale up into widespread, clinically meaningful improvements for early‐stage Alzheimer's patients. Additionally, it significantly raises the risk of injection site reactions and amyloid‐related imaging abnormalities. Therefore, the current data does not fully justify its routine use in treating early‐stage AD. Furthermore, future research is warranted with a major focus on optimizing dose, patient selection, and combination strategies in order to improve safety and efficacy and provide significant clinical benefits.\n\nM.N.J. conceptualized the study and formulated the research question. S.M.K. and J.M.H. conducted the literature search and screened studies. S.M. and A.M. performed the data extraction of the included studies. H.A. and A.M. performed the statistical analyses. M.K. assessed study quality and risk of bias. N.A., A.H., and A.Z. wrote the original manuscript. M.N.J. revised the manuscript for corrections.\n\nThe authors have nothing to report.\n\nThe authors have nothing to report.\n\nThe authors have nothing to report.\n\nThe authors declare no conflicts of interest.\n\nThe authors have nothing to report.\n\nAll data referenced in this article are publicly available in the original publication and cited sources. No new data were generated or analyzed in the preparation of this manuscript.",
+ "sections": [
+  {
+   "id": "title",
+   "title": "Title",
+   "kind": "title",
+   "paragraphs": [
+    {
+     "id": "title.p1",
+     "kind": "title",
+     "start": 0,
+     "end": 90,
+     "sentences": [
+      {
+       "id": "title.p1.k1",
+       "start": 0,
+       "end": 90
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a1",
+   "title": "Abstract",
+   "kind": "abstract",
+   "paragraphs": [
+    {
+     "id": "a1.p1",
+     "kind": "abstract",
+     "start": 92,
+     "end": 427,
+     "sentences": [
+      {
+       "id": "a1.p1.k1",
+       "start": 92,
+       "end": 206
+      },
+      {
+       "id": "a1.p1.k2",
+       "start": 207,
+       "end": 297
+      },
+      {
+       "id": "a1.p1.k3",
+       "start": 298,
+       "end": 427
+      }
+     ]
+    },
+    {
+     "id": "a1.p2",
+     "kind": "abstract",
+     "start": 429,
+     "end": 1002,
+     "sentences": [
+      {
+       "id": "a1.p2.k1",
+       "start": 429,
+       "end": 662
+      },
+      {
+       "id": "a1.p2.k2",
+       "start": 663,
+       "end": 761
+      },
+      {
+       "id": "a1.p2.k3",
+       "start": 762,
+       "end": 848
+      },
+      {
+       "id": "a1.p2.k4",
+       "start": 849,
+       "end": 900
+      },
+      {
+       "id": "a1.p2.k5",
+       "start": 901,
+       "end": 1002
+      }
+     ]
+    },
+    {
+     "id": "a1.p3",
+     "kind": "abstract",
+     "start": 1004,
+     "end": 1815,
+     "sentences": [
+      {
+       "id": "a1.p3.k1",
+       "start": 1004,
+       "end": 1091
+      },
+      {
+       "id": "a1.p3.k2",
+       "start": 1092,
+       "end": 1376
+      },
+      {
+       "id": "a1.p3.k3",
+       "start": 1377,
+       "end": 1594
+      },
+      {
+       "id": "a1.p3.k4",
+       "start": 1595,
+       "end": 1647
+      },
+      {
+       "id": "a1.p3.k5",
+       "start": 1648,
+       "end": 1815
+      }
+     ]
+    },
+    {
+     "id": "a1.p4",
+     "kind": "abstract",
+     "start": 1817,
+     "end": 2205,
+     "sentences": [
+      {
+       "id": "a1.p4.k1",
+       "start": 1817,
+       "end": 2084
+      },
+      {
+       "id": "a1.p4.k2",
+       "start": 2085,
+       "end": 2205
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "title": "Introduction",
+   "kind": "body",
+   "paragraphs": [
+    {
+     "id": "s2.p1",
+     "kind": "paragraph",
+     "start": 2207,
+     "end": 2980,
+     "sentences": [
+      {
+       "id": "s2.p1.k1",
+       "start": 2207,
+       "end": 2364
+      },
+      {
+       "id": "s2.p1.k2",
+       "start": 2365,
+       "end": 2408
+      },
+      {
+       "id": "s2.p1.k3",
+       "start": 2409,
+       "end": 2598
+      },
+      {
+       "id": "s2.p1.k4",
+       "start": 2599,
+       "end": 2720
+      },
+      {
+       "id": "s2.p1.k5",
+       "start": 2721,
+       "end": 2888
+      },
+      {
+       "id": "s2.p1.k6",
+       "start": 2889,
+       "end": 2980
+      }
+     ]
+    },
+    {
+     "id": "s2.p2",
+     "kind": "paragraph",
+     "start": 2982,
+     "end": 4220,
+     "sentences": [
+      {
+       "id": "s2.p2.k1",
+       "start": 2982,
+       "end": 3136
+      },
+      {
+       "id": "s2.p2.k2",
+       "start": 3137,
+       "end": 3346
+      },
+      {
+       "id": "s2.p2.k3",
+       "start": 3347,
+       "end": 3522
+      },
+      {
+       "id": "s2.p2.k4",
+       "start": 3523,
+       "end": 3730
+      },
+      {
+       "id": "s2.p2.k5",
+       "start": 3731,
+       "end": 3896
+      },
+      {
+       "id": "s2.p2.k6",
+       "start": 3897,
+       "end": 4037
+      },
+      {
+       "id": "s2.p2.k7",
+       "start": 4038,
+       "end": 4220
+      }
+     ]
+    },
+    {
+     "id": "s2.p3",
+     "kind": "paragraph",
+     "start": 4222,
+     "end": 5428,
+     "sentences": [
+      {
+       "id": "s2.p3.k1",
+       "start": 4222,
+       "end": 4341
+      },
+      {
+       "id": "s2.p3.k2",
+       "start": 4342,
+       "end": 4573
+      },
+      {
+       "id": "s2.p3.k3",
+       "start": 4574,
+       "end": 4864
+      },
+      {
+       "id": "s2.p3.k4",
+       "start": 4865,
+       "end": 5093
+      },
+      {
+       "id": "s2.p3.k5",
+       "start": 5094,
+       "end": 5217
+      },
+      {
+       "id": "s2.p3.k6",
+       "start": 5218,
+       "end": 5428
+      }
+     ]
+    },
+    {
+     "id": "s2.p4",
+     "kind": "paragraph",
+     "start": 5430,
+     "end": 6218,
+     "sentences": [
+      {
+       "id": "s2.p4.k1",
+       "start": 5430,
+       "end": 5702
+      },
+      {
+       "id": "s2.p4.k2",
+       "start": 5703,
+       "end": 5936
+      },
+      {
+       "id": "s2.p4.k3",
+       "start": 5937,
+       "end": 6218
+      }
+     ]
+    },
+    {
+     "id": "s2.p5",
+     "kind": "paragraph",
+     "start": 6220,
+     "end": 7072,
+     "sentences": [
+      {
+       "id": "s2.p5.k1",
+       "start": 6220,
+       "end": 6441
+      },
+      {
+       "id": "s2.p5.k2",
+       "start": 6442,
+       "end": 6933
+      },
+      {
+       "id": "s2.p5.k3",
+       "start": 6934,
+       "end": 7072
+      }
+     ]
+    },
+    {
+     "id": "s2.p6",
+     "kind": "paragraph",
+     "start": 7074,
+     "end": 7997,
+     "sentences": [
+      {
+       "id": "s2.p6.k1",
+       "start": 7074,
+       "end": 7268
+      },
+      {
+       "id": "s2.p6.k2",
+       "start": 7269,
+       "end": 7457
+      },
+      {
+       "id": "s2.p6.k3",
+       "start": 7458,
+       "end": 7601
+      },
+      {
+       "id": "s2.p6.k4",
+       "start": 7602,
+       "end": 7800
+      },
+      {
+       "id": "s2.p6.k5",
+       "start": 7801,
+       "end": 7997
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "title": "Methods > Study Design",
+   "kind": "body",
+   "paragraphs": [
+    {
+     "id": "s5.p1",
+     "kind": "paragraph",
+     "start": 7999,
+     "end": 8411,
+     "sentences": [
+      {
+       "id": "s5.p1.k1",
+       "start": 7999,
+       "end": 8184
+      },
+      {
+       "id": "s5.p1.k2",
+       "start": 8185,
+       "end": 8411
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s7",
+   "title": "Methods > Data Sources and Search Strategy",
+   "kind": "body",
+   "paragraphs": [
+    {
+     "id": "s7.p1",
+     "kind": "paragraph",
+     "start": 8413,
+     "end": 9263,
+     "sentences": [
+      {
+       "id": "s7.p1.k1",
+       "start": 8413,
+       "end": 8566
+      },
+      {
+       "id": "s7.p1.k2",
+       "start": 8567,
+       "end": 8696
+      },
+      {
+       "id": "s7.p1.k3",
+       "start": 8697,
+       "end": 8969
+      },
+      {
+       "id": "s7.p1.k4",
+       "start": 8970,
+       "end": 9045
+      },
+      {
+       "id": "s7.p1.k5",
+       "start": 9046,
+       "end": 9263
+      }
+     ]
+    },
+    {
+     "id": "s7.p2",
+     "kind": "paragraph",
+     "start": 9265,
+     "end": 9726,
+     "sentences": [
+      {
+       "id": "s7.p2.k1",
+       "start": 9265,
+       "end": 9424
+      },
+      {
+       "id": "s7.p2.k2",
+       "start": 9425,
+       "end": 9566
+      },
+      {
+       "id": "s7.p2.k3",
+       "start": 9567,
+       "end": 9617
+      },
+      {
+       "id": "s7.p2.k4",
+       "start": 9618,
+       "end": 9726
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s9",
+   "title": "Methods > Study Selection and Inclusion Criteria",
+   "kind": "body",
+   "paragraphs": [
+    {
+     "id": "s9.p1",
+     "kind": "paragraph",
+     "start": 9728,
+     "end": 10800,
+     "sentences": [
+      {
+       "id": "s9.p1.k1",
+       "start": 9728,
+       "end": 9847
+      },
+      {
+       "id": "s9.p1.k2",
+       "start": 9848,
+       "end": 9959
+      },
+      {
+       "id": "s9.p1.k3",
+       "start": 9960,
+       "end": 10072
+      },
+      {
+       "id": "s9.p1.k4",
+       "start": 10073,
+       "end": 10414
+      },
+      {
+       "id": "s9.p1.k5",
+       "start": 10415,
+       "end": 10575
+      },
+      {
+       "id": "s9.p1.k6",
+       "start": 10576,
+       "end": 10699
+      },
+      {
+       "id": "s9.p1.k7",
+       "start": 10700,
+       "end": 10800
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s11",
+   "title": "Methods > Data Extraction and Outcomes",
+   "kind": "body",
+   "paragraphs": [
+    {
+     "id": "s11.p1",
+     "kind": "paragraph",
+     "start": 10802,
+     "end": 11378,
+     "sentences": [
+      {
+       "id": "s11.p1.k1",
+       "start": 10802,
+       "end": 10967
+      },
+      {
+       "id": "s11.p1.k2",
+       "start": 10968,
+       "end": 11048
+      },
+      {
+       "id": "s11.p1.k3",
+       "start": 11049,
+       "end": 11110
+      },
+      {
+       "id": "s11.p1.k4",
+       "start": 11111,
+       "end": 11191
+      },
+      {
+       "id": "s11.p1.k5",
+       "start": 11192,
+       "end": 11378
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s13",
+   "title": "Methods > Statistical Analysis and Quality Assessment",
+   "kind": "body",
+   "paragraphs": [
+    {
+     "id": "s13.p1",
+     "kind": "paragraph",
+     "start": 11380,
+     "end": 12451,
+     "sentences": [
+      {
+       "id": "s13.p1.k1",
+       "start": 11380,
+       "end": 11448
+      },
+      {
+       "id": "s13.p1.k2",
+       "start": 11449,
+       "end": 11524
+      },
+      {
+       "id": "s13.p1.k3",
+       "start": 11525,
+       "end": 11732
+      },
+      {
+       "id": "s13.p1.k4",
+       "start": 11733,
+       "end": 11821
+      },
+      {
+       "id": "s13.p1.k5",
+       "start": 11822,
+       "end": 11927
+      },
+      {
+       "id": "s13.p1.k6",
+       "start": 11928,
+       "end": 12072
+      },
+      {
+       "id": "s13.p1.k7",
+       "start": 12073,
+       "end": 12228
+      },
+      {
+       "id": "s13.p1.k8",
+       "start": 12229,
+       "end": 12359
+      },
+      {
+       "id": "s13.p1.k9",
+       "start": 12360,
+       "end": 12451
+      }
+     ]
+    },
+    {
+     "id": "s13.p2",
+     "kind": "paragraph",
+     "start": 12453,
+     "end": 13313,
+     "sentences": [
+      {
+       "id": "s13.p2.k1",
+       "start": 12453,
+       "end": 12727
+      },
+      {
+       "id": "s13.p2.k2",
+       "start": 12728,
+       "end": 13009
+      },
+      {
+       "id": "s13.p2.k3",
+       "start": 13010,
+       "end": 13165
+      },
+      {
+       "id": "s13.p2.k4",
+       "start": 13166,
+       "end": 13313
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "title": "Results > Search Results and Baseline Characteristics",
+   "kind": "body",
+   "paragraphs": [
+    {
+     "id": "s17.p1",
+     "kind": "paragraph",
+     "start": 13315,
+     "end": 14043,
+     "sentences": [
+      {
+       "id": "s17.p1.k1",
+       "start": 13315,
+       "end": 13417
+      },
+      {
+       "id": "s17.p1.k2",
+       "start": 13418,
+       "end": 13538
+      },
+      {
+       "id": "s17.p1.k3",
+       "start": 13539,
+       "end": 13757
+      },
+      {
+       "id": "s17.p1.k4",
+       "start": 13758,
+       "end": 13852
+      },
+      {
+       "id": "s17.p1.k5",
+       "start": 13853,
+       "end": 13961
+      },
+      {
+       "id": "s17.p1.k6",
+       "start": 13962,
+       "end": 14043
+      }
+     ]
+    },
+    {
+     "id": "s17.p2",
+     "kind": "paragraph",
+     "start": 14045,
+     "end": 14654,
+     "sentences": [
+      {
+       "id": "s17.p2.k1",
+       "start": 14045,
+       "end": 14216
+      },
+      {
+       "id": "s17.p2.k2",
+       "start": 14217,
+       "end": 14414
+      },
+      {
+       "id": "s17.p2.k3",
+       "start": 14415,
+       "end": 14572
+      },
+      {
+       "id": "s17.p2.k4",
+       "start": 14573,
+       "end": 14654
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t1",
+   "title": "TABLE 1",
+   "kind": "table",
+   "paragraphs": [
+    {
+     "id": "t1.p1",
+     "kind": "caption",
+     "start": 14656,
+     "end": 14709,
+     "sentences": [
+      {
+       "id": "t1.p1.k1",
+       "start": 14656,
+       "end": 14709
+      }
+     ],
+     "table_id": "t1"
+    },
+    {
+     "id": "t1.p2",
+     "kind": "table_row",
+     "start": 14711,
+     "end": 14830,
+     "sentences": [
+      {
+       "id": "t1.p2.k1",
+       "start": 14711,
+       "end": 14830
+      }
+     ],
+     "table_id": "t1"
+    },
+    {
+     "id": "t1.p3",
+     "kind": "table_row",
+     "start": 14832,
+     "end": 14968,
+     "sentences": [
+      {
+       "id": "t1.p3.k1",
+       "start": 14832,
+       "end": 14968
+      }
+     ],
+     "table_id": "t1"
+    },
+    {
+     "id": "t1.p4",
+     "kind": "table_row",
+     "start": 14970,
+     "end": 15104,
+     "sentences": [
+      {
+       "id": "t1.p4.k1",
+       "start": 14970,
+       "end": 15104
+      }
+     ],
+     "table_id": "t1"
+    },
+    {
+     "id": "t1.p5",
+     "kind": "table_row",
+     "start": 15106,
+     "end": 15246,
+     "sentences": [
+      {
+       "id": "t1.p5.k1",
+       "start": 15106,
+       "end": 15246
+      }
+     ],
+     "table_id": "t1"
+    },
+    {
+     "id": "t1.p6",
+     "kind": "table_row",
+     "start": 15248,
+     "end": 15389,
+     "sentences": [
+      {
+       "id": "t1.p6.k1",
+       "start": 15248,
+       "end": 15389
+      }
+     ],
+     "table_id": "t1"
+    },
+    {
+     "id": "t1.p7",
+     "kind": "table_row",
+     "start": 15391,
+     "end": 15633,
+     "sentences": [
+      {
+       "id": "t1.p7.k1",
+       "start": 15391,
+       "end": 15633
+      }
+     ],
+     "table_id": "t1"
+    },
+    {
+     "id": "t1.p8",
+     "kind": "table_row",
+     "start": 15635,
+     "end": 15918,
+     "sentences": [
+      {
+       "id": "t1.p8.k1",
+       "start": 15635,
+       "end": 15918
+      }
+     ],
+     "table_id": "t1"
+    },
+    {
+     "id": "t1.p9",
+     "kind": "table_row",
+     "start": 15920,
+     "end": 16056,
+     "sentences": [
+      {
+       "id": "t1.p9.k1",
+       "start": 15920,
+       "end": 16056
+      }
+     ],
+     "table_id": "t1"
+    }
+   ]
+  },
+  {
+   "id": "s19",
+   "title": "Results > Quality Assessment",
+   "kind": "body",
+   "paragraphs": [
+    {
+     "id": "s19.p1",
+     "kind": "paragraph",
+     "start": 16058,
+     "end": 16629,
+     "sentences": [
+      {
+       "id": "s19.p1.k1",
+       "start": 16058,
+       "end": 16137
+      },
+      {
+       "id": "s19.p1.k2",
+       "start": 16138,
+       "end": 16282
+      },
+      {
+       "id": "s19.p1.k3",
+       "start": 16283,
+       "end": 16368
+      },
+      {
+       "id": "s19.p1.k4",
+       "start": 16369,
+       "end": 16484
+      },
+      {
+       "id": "s19.p1.k5",
+       "start": 16485,
+       "end": 16629
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s21",
+   "title": "Results > Primary Outcomes (Clinical Scores)",
+   "kind": "body",
+   "paragraphs": [
+    {
+     "id": "s21.p1",
+     "kind": "paragraph",
+     "start": 16631,
+     "end": 16886,
+     "sentences": [
+      {
+       "id": "s21.p1.k1",
+       "start": 16631,
+       "end": 16737
+      },
+      {
+       "id": "s21.p1.k2",
+       "start": 16738,
+       "end": 16886
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s22",
+   "title": "Results > Primary Outcomes (Clinical Scores) > CDR‐SB Score",
+   "kind": "body",
+   "paragraphs": [
+    {
+     "id": "s22.p1",
+     "kind": "paragraph",
+     "start": 16888,
+     "end": 17332,
+     "sentences": [
+      {
+       "id": "s22.p1.k1",
+       "start": 16888,
+       "end": 17018
+      },
+      {
+       "id": "s22.p1.k2",
+       "start": 17019,
+       "end": 17168
+      },
+      {
+       "id": "s22.p1.k3",
+       "start": 17169,
+       "end": 17332
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s24",
+   "title": "Results > Primary Outcomes (Clinical Scores) > FAQ Score",
+   "kind": "body",
+   "paragraphs": [
+    {
+     "id": "s24.p1",
+     "kind": "paragraph",
+     "start": 17334,
+     "end": 17990,
+     "sentences": [
+      {
+       "id": "s24.p1.k1",
+       "start": 17334,
+       "end": 17463
+      },
+      {
+       "id": "s24.p1.k2",
+       "start": 17464,
+       "end": 17652
+      },
+      {
+       "id": "s24.p1.k3",
+       "start": 17653,
+       "end": 17748
+      },
+      {
+       "id": "s24.p1.k4",
+       "start": 17749,
+       "end": 17990
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s26",
+   "title": "Results > Primary Outcomes (Clinical Scores) > Amyloid‐PET Score",
+   "kind": "body",
+   "paragraphs": [
+    {
+     "id": "s26.p1",
+     "kind": "paragraph",
+     "start": 17992,
+     "end": 18650,
+     "sentences": [
+      {
+       "id": "s26.p1.k1",
+       "start": 17992,
+       "end": 18081
+      },
+      {
+       "id": "s26.p1.k2",
+       "start": 18082,
+       "end": 18278
+      },
+      {
+       "id": "s26.p1.k3",
+       "start": 18279,
+       "end": 18650
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s29",
+   "title": "Results > Secondary Outcomes (Clinical Scores)",
+   "kind": "body",
+   "paragraphs": [
+    {
+     "id": "s29.p1",
+     "kind": "paragraph",
+     "start": 18652,
+     "end": 18812,
+     "sentences": [
+      {
+       "id": "s29.p1.k1",
+       "start": 18652,
+       "end": 18812
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s30",
+   "title": "Results > Secondary Outcomes (Clinical Scores) > MMSE Score, ADCS‐ADL Score, and ADAS‐Cog13 Score",
+   "kind": "body",
+   "paragraphs": [
+    {
+     "id": "s30.p1",
+     "kind": "paragraph",
+     "start": 18814,
+     "end": 19648,
+     "sentences": [
+      {
+       "id": "s30.p1.k1",
+       "start": 18814,
+       "end": 19018
+      },
+      {
+       "id": "s30.p1.k2",
+       "start": 19019,
+       "end": 19205
+      },
+      {
+       "id": "s30.p1.k3",
+       "start": 19206,
+       "end": 19401
+      },
+      {
+       "id": "s30.p1.k4",
+       "start": 19402,
+       "end": 19648
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s34",
+   "title": "Results > Safety Outcomes > ARIA‐E and ARIA‐H",
+   "kind": "body",
+   "paragraphs": [
+    {
+     "id": "s34.p1",
+     "kind": "paragraph",
+     "start": 19650,
+     "end": 20595,
+     "sentences": [
+      {
+       "id": "s34.p1.k1",
+       "start": 19650,
+       "end": 19770
+      },
+      {
+       "id": "s34.p1.k2",
+       "start": 19771,
+       "end": 19854
+      },
+      {
+       "id": "s34.p1.k3",
+       "start": 19855,
+       "end": 19938
+      },
+      {
+       "id": "s34.p1.k4",
+       "start": 19939,
+       "end": 20190
+      },
+      {
+       "id": "s34.p1.k5",
+       "start": 20191,
+       "end": 20595
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s37",
+   "title": "Results > Gantenerumab Adverse Events",
+   "kind": "body",
+   "paragraphs": [
+    {
+     "id": "s37.p1",
+     "kind": "paragraph",
+     "start": 20597,
+     "end": 21146,
+     "sentences": [
+      {
+       "id": "s37.p1.k1",
+       "start": 20597,
+       "end": 20711
+      },
+      {
+       "id": "s37.p1.k2",
+       "start": 20712,
+       "end": 20940
+      },
+      {
+       "id": "s37.p1.k3",
+       "start": 20941,
+       "end": 21146
+      }
+     ]
+    },
+    {
+     "id": "s37.p2",
+     "kind": "paragraph",
+     "start": 21148,
+     "end": 22136,
+     "sentences": [
+      {
+       "id": "s37.p2.k1",
+       "start": 21148,
+       "end": 21243
+      },
+      {
+       "id": "s37.p2.k2",
+       "start": 21244,
+       "end": 21871
+      },
+      {
+       "id": "s37.p2.k3",
+       "start": 21872,
+       "end": 22022
+      },
+      {
+       "id": "s37.p2.k4",
+       "start": 22023,
+       "end": 22136
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s39",
+   "title": "Results > Meta‐Regression of ARIA‐E and ARIA‐H Versus Baseline CDR‐SB",
+   "kind": "body",
+   "paragraphs": [
+    {
+     "id": "s39.p1",
+     "kind": "paragraph",
+     "start": 22138,
+     "end": 22652,
+     "sentences": [
+      {
+       "id": "s39.p1.k1",
+       "start": 22138,
+       "end": 22384
+      },
+      {
+       "id": "s39.p1.k2",
+       "start": 22385,
+       "end": 22652
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s41",
+   "title": "Results > Sensitivity Analysis",
+   "kind": "body",
+   "paragraphs": [
+    {
+     "id": "s41.p1",
+     "kind": "paragraph",
+     "start": 22654,
+     "end": 23503,
+     "sentences": [
+      {
+       "id": "s41.p1.k1",
+       "start": 22654,
+       "end": 22778
+      },
+      {
+       "id": "s41.p1.k2",
+       "start": 22779,
+       "end": 22982
+      },
+      {
+       "id": "s41.p1.k3",
+       "start": 22983,
+       "end": 23175
+      },
+      {
+       "id": "s41.p1.k4",
+       "start": 23176,
+       "end": 23324
+      },
+      {
+       "id": "s41.p1.k5",
+       "start": 23325,
+       "end": 23503
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s43",
+   "title": "Results > Certainty of Evidence",
+   "kind": "body",
+   "paragraphs": [
+    {
+     "id": "s43.p1",
+     "kind": "paragraph",
+     "start": 23505,
+     "end": 24534,
+     "sentences": [
+      {
+       "id": "s43.p1.k1",
+       "start": 23505,
+       "end": 23608
+      },
+      {
+       "id": "s43.p1.k2",
+       "start": 23609,
+       "end": 23790
+      },
+      {
+       "id": "s43.p1.k3",
+       "start": 23791,
+       "end": 23962
+      },
+      {
+       "id": "s43.p1.k4",
+       "start": 23963,
+       "end": 24151
+      },
+      {
+       "id": "s43.p1.k5",
+       "start": 24152,
+       "end": 24367
+      },
+      {
+       "id": "s43.p1.k6",
+       "start": 24368,
+       "end": 24534
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s45",
+   "title": "Results > Publication Bias",
+   "kind": "body",
+   "paragraphs": [
+    {
+     "id": "s45.p1",
+     "kind": "paragraph",
+     "start": 24536,
+     "end": 25392,
+     "sentences": [
+      {
+       "id": "s45.p1.k1",
+       "start": 24536,
+       "end": 24817
+      },
+      {
+       "id": "s45.p1.k2",
+       "start": 24818,
+       "end": 24986
+      },
+      {
+       "id": "s45.p1.k3",
+       "start": 24987,
+       "end": 25112
+      },
+      {
+       "id": "s45.p1.k4",
+       "start": 25113,
+       "end": 25392
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s48",
+   "title": "Discussion",
+   "kind": "body",
+   "paragraphs": [
+    {
+     "id": "s48.p1",
+     "kind": "paragraph",
+     "start": 25394,
+     "end": 26373,
+     "sentences": [
+      {
+       "id": "s48.p1.k1",
+       "start": 25394,
+       "end": 25619
+      },
+      {
+       "id": "s48.p1.k2",
+       "start": 25620,
+       "end": 25960
+      },
+      {
+       "id": "s48.p1.k3",
+       "start": 25961,
+       "end": 26095
+      },
+      {
+       "id": "s48.p1.k4",
+       "start": 26096,
+       "end": 26373
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s49",
+   "title": "Discussion > Efficacy on Primary Cognitive and Functional Endpoints",
+   "kind": "body",
+   "paragraphs": [
+    {
+     "id": "s49.p1",
+     "kind": "paragraph",
+     "start": 26375,
+     "end": 27586,
+     "sentences": [
+      {
+       "id": "s49.p1.k1",
+       "start": 26375,
+       "end": 26641
+      },
+      {
+       "id": "s49.p1.k2",
+       "start": 26642,
+       "end": 26738
+      },
+      {
+       "id": "s49.p1.k3",
+       "start": 26739,
+       "end": 26948
+      },
+      {
+       "id": "s49.p1.k4",
+       "start": 26949,
+       "end": 27246
+      },
+      {
+       "id": "s49.p1.k5",
+       "start": 27247,
+       "end": 27586
+      }
+     ]
+    },
+    {
+     "id": "s49.p2",
+     "kind": "paragraph",
+     "start": 27588,
+     "end": 28458,
+     "sentences": [
+      {
+       "id": "s49.p2.k1",
+       "start": 27588,
+       "end": 28034
+      },
+      {
+       "id": "s49.p2.k2",
+       "start": 28035,
+       "end": 28252
+      },
+      {
+       "id": "s49.p2.k3",
+       "start": 28253,
+       "end": 28458
+      }
+     ]
+    },
+    {
+     "id": "s49.p3",
+     "kind": "paragraph",
+     "start": 28460,
+     "end": 29297,
+     "sentences": [
+      {
+       "id": "s49.p3.k1",
+       "start": 28460,
+       "end": 28634
+      },
+      {
+       "id": "s49.p3.k2",
+       "start": 28635,
+       "end": 28698
+      },
+      {
+       "id": "s49.p3.k3",
+       "start": 28699,
+       "end": 28911
+      },
+      {
+       "id": "s49.p3.k4",
+       "start": 28912,
+       "end": 29142
+      },
+      {
+       "id": "s49.p3.k5",
+       "start": 29143,
+       "end": 29297
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s51",
+   "title": "Discussion > Efficacy on Secondary Biomarker and Exploratory Cognitive Outcomes",
+   "kind": "body",
+   "paragraphs": [
+    {
+     "id": "s51.p1",
+     "kind": "paragraph",
+     "start": 29299,
+     "end": 30166,
+     "sentences": [
+      {
+       "id": "s51.p1.k1",
+       "start": 29299,
+       "end": 29383
+      },
+      {
+       "id": "s51.p1.k2",
+       "start": 29384,
+       "end": 29628
+      },
+      {
+       "id": "s51.p1.k3",
+       "start": 29629,
+       "end": 29730
+      },
+      {
+       "id": "s51.p1.k4",
+       "start": 29731,
+       "end": 29928
+      },
+      {
+       "id": "s51.p1.k5",
+       "start": 29929,
+       "end": 30166
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s53",
+   "title": "Discussion > Safety Profile and Clinical Significance of ARIA",
+   "kind": "body",
+   "paragraphs": [
+    {
+     "id": "s53.p1",
+     "kind": "paragraph",
+     "start": 30168,
+     "end": 31675,
+     "sentences": [
+      {
+       "id": "s53.p1.k1",
+       "start": 30168,
+       "end": 30271
+      },
+      {
+       "id": "s53.p1.k2",
+       "start": 30272,
+       "end": 30371
+      },
+      {
+       "id": "s53.p1.k3",
+       "start": 30372,
+       "end": 30614
+      },
+      {
+       "id": "s53.p1.k4",
+       "start": 30615,
+       "end": 30828
+      },
+      {
+       "id": "s53.p1.k5",
+       "start": 30829,
+       "end": 31163
+      },
+      {
+       "id": "s53.p1.k6",
+       "start": 31164,
+       "end": 31320
+      },
+      {
+       "id": "s53.p1.k7",
+       "start": 31321,
+       "end": 31675
+      }
+     ]
+    },
+    {
+     "id": "s53.p2",
+     "kind": "paragraph",
+     "start": 31677,
+     "end": 32862,
+     "sentences": [
+      {
+       "id": "s53.p2.k1",
+       "start": 31677,
+       "end": 31794
+      },
+      {
+       "id": "s53.p2.k2",
+       "start": 31795,
+       "end": 32048
+      },
+      {
+       "id": "s53.p2.k3",
+       "start": 32049,
+       "end": 32457
+      },
+      {
+       "id": "s53.p2.k4",
+       "start": 32458,
+       "end": 32610
+      },
+      {
+       "id": "s53.p2.k5",
+       "start": 32611,
+       "end": 32862
+      }
+     ]
+    },
+    {
+     "id": "s53.p3",
+     "kind": "paragraph",
+     "start": 32864,
+     "end": 33877,
+     "sentences": [
+      {
+       "id": "s53.p3.k1",
+       "start": 32864,
+       "end": 32995
+      },
+      {
+       "id": "s53.p3.k2",
+       "start": 32996,
+       "end": 33177
+      },
+      {
+       "id": "s53.p3.k3",
+       "start": 33178,
+       "end": 33378
+      },
+      {
+       "id": "s53.p3.k4",
+       "start": 33379,
+       "end": 33569
+      },
+      {
+       "id": "s53.p3.k5",
+       "start": 33570,
+       "end": 33877
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s55",
+   "title": "Discussion > Clinical Implications",
+   "kind": "body",
+   "paragraphs": [
+    {
+     "id": "s55.p1",
+     "kind": "paragraph",
+     "start": 33879,
+     "end": 35251,
+     "sentences": [
+      {
+       "id": "s55.p1.k1",
+       "start": 33879,
+       "end": 34013
+      },
+      {
+       "id": "s55.p1.k2",
+       "start": 34014,
+       "end": 34227
+      },
+      {
+       "id": "s55.p1.k3",
+       "start": 34228,
+       "end": 34521
+      },
+      {
+       "id": "s55.p1.k4",
+       "start": 34522,
+       "end": 34942
+      },
+      {
+       "id": "s55.p1.k5",
+       "start": 34943,
+       "end": 35116
+      },
+      {
+       "id": "s55.p1.k6",
+       "start": 35117,
+       "end": 35251
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s57",
+   "title": "Discussion > Strengths and Limitations",
+   "kind": "body",
+   "paragraphs": [
+    {
+     "id": "s57.p1",
+     "kind": "paragraph",
+     "start": 35253,
+     "end": 36233,
+     "sentences": [
+      {
+       "id": "s57.p1.k1",
+       "start": 35253,
+       "end": 35345
+      },
+      {
+       "id": "s57.p1.k2",
+       "start": 35346,
+       "end": 35615
+      },
+      {
+       "id": "s57.p1.k3",
+       "start": 35616,
+       "end": 35771
+      },
+      {
+       "id": "s57.p1.k4",
+       "start": 35772,
+       "end": 36140
+      },
+      {
+       "id": "s57.p1.k5",
+       "start": 36141,
+       "end": 36233
+      }
+     ]
+    },
+    {
+     "id": "s57.p2",
+     "kind": "paragraph",
+     "start": 36235,
+     "end": 37665,
+     "sentences": [
+      {
+       "id": "s57.p2.k1",
+       "start": 36235,
+       "end": 36486
+      },
+      {
+       "id": "s57.p2.k2",
+       "start": 36487,
+       "end": 36694
+      },
+      {
+       "id": "s57.p2.k3",
+       "start": 36695,
+       "end": 36951
+      },
+      {
+       "id": "s57.p2.k4",
+       "start": 36952,
+       "end": 37183
+      },
+      {
+       "id": "s57.p2.k5",
+       "start": 37184,
+       "end": 37402
+      },
+      {
+       "id": "s57.p2.k6",
+       "start": 37403,
+       "end": 37665
+      }
+     ]
+    },
+    {
+     "id": "s57.p3",
+     "kind": "paragraph",
+     "start": 37667,
+     "end": 38471,
+     "sentences": [
+      {
+       "id": "s57.p3.k1",
+       "start": 37667,
+       "end": 37799
+      },
+      {
+       "id": "s57.p3.k2",
+       "start": 37800,
+       "end": 37916
+      },
+      {
+       "id": "s57.p3.k3",
+       "start": 37917,
+       "end": 38136
+      },
+      {
+       "id": "s57.p3.k4",
+       "start": 38137,
+       "end": 38471
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s60",
+   "title": "Conclusion",
+   "kind": "body",
+   "paragraphs": [
+    {
+     "id": "s60.p1",
+     "kind": "paragraph",
+     "start": 38473,
+     "end": 39473,
+     "sentences": [
+      {
+       "id": "s60.p1.k1",
+       "start": 38473,
+       "end": 38730
+      },
+      {
+       "id": "s60.p1.k2",
+       "start": 38731,
+       "end": 38890
+      },
+      {
+       "id": "s60.p1.k3",
+       "start": 38891,
+       "end": 39050
+      },
+      {
+       "id": "s60.p1.k4",
+       "start": 39051,
+       "end": 39168
+      },
+      {
+       "id": "s60.p1.k5",
+       "start": 39169,
+       "end": 39263
+      },
+      {
+       "id": "s60.p1.k6",
+       "start": 39264,
+       "end": 39473
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s62",
+   "title": "Author Contributions",
+   "kind": "body",
+   "paragraphs": [
+    {
+     "id": "s62.p1",
+     "kind": "paragraph",
+     "start": 39475,
+     "end": 39880,
+     "sentences": [
+      {
+       "id": "s62.p1.k1",
+       "start": 39475,
+       "end": 39544
+      },
+      {
+       "id": "s62.p1.k2",
+       "start": 39545,
+       "end": 39616
+      },
+      {
+       "id": "s62.p1.k3",
+       "start": 39617,
+       "end": 39685
+      },
+      {
+       "id": "s62.p1.k4",
+       "start": 39686,
+       "end": 39735
+      },
+      {
+       "id": "s62.p1.k5",
+       "start": 39736,
+       "end": 39781
+      },
+      {
+       "id": "s62.p1.k6",
+       "start": 39782,
+       "end": 39833
+      },
+      {
+       "id": "s62.p1.k7",
+       "start": 39834,
+       "end": 39880
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s64",
+   "title": "Funding",
+   "kind": "body",
+   "paragraphs": [
+    {
+     "id": "s64.p1",
+     "kind": "paragraph",
+     "start": 39882,
+     "end": 39917,
+     "sentences": [
+      {
+       "id": "s64.p1.k1",
+       "start": 39882,
+       "end": 39917
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s66",
+   "title": "Ethics Statement",
+   "kind": "body",
+   "paragraphs": [
+    {
+     "id": "s66.p1",
+     "kind": "paragraph",
+     "start": 39919,
+     "end": 39954,
+     "sentences": [
+      {
+       "id": "s66.p1.k1",
+       "start": 39919,
+       "end": 39954
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s68",
+   "title": "Consent",
+   "kind": "body",
+   "paragraphs": [
+    {
+     "id": "s68.p1",
+     "kind": "paragraph",
+     "start": 39956,
+     "end": 39991,
+     "sentences": [
+      {
+       "id": "s68.p1.k1",
+       "start": 39956,
+       "end": 39991
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s70",
+   "title": "Conflicts of Interest",
+   "kind": "body",
+   "paragraphs": [
+    {
+     "id": "s70.p1",
+     "kind": "paragraph",
+     "start": 39993,
+     "end": 40038,
+     "sentences": [
+      {
+       "id": "s70.p1.k1",
+       "start": 39993,
+       "end": 40038
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b1",
+   "title": "Acknowledgments",
+   "kind": "back",
+   "paragraphs": [
+    {
+     "id": "b1.p1",
+     "kind": "paragraph",
+     "start": 40040,
+     "end": 40075,
+     "sentences": [
+      {
+       "id": "b1.p1.k1",
+       "start": 40040,
+       "end": 40075
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "title": "Data Availability Statement",
+   "kind": "back",
+   "paragraphs": [
+    {
+     "id": "b2.p1",
+     "kind": "paragraph",
+     "start": 40077,
+     "end": 40260,
+     "sentences": [
+      {
+       "id": "b2.p1.k1",
+       "start": 40077,
+       "end": 40182
+      },
+      {
+       "id": "b2.p1.k2",
+       "start": 40183,
+       "end": 40260
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "citations": [
+  {
+   "marker": "2025",
+   "start": 2358,
+   "end": 2362,
+   "ref_ids": [
+    "brb371643-bib-0041"
+   ],
+   "sentence_id": "s2.p1.k1"
+  },
+  {
+   "marker": "2021",
+   "start": 2592,
+   "end": 2596,
+   "ref_ids": [
+    "brb371643-bib-0017"
+   ],
+   "sentence_id": "s2.p1.k3"
+  },
+  {
+   "marker": "2021",
+   "start": 2882,
+   "end": 2886,
+   "ref_ids": [
+    "brb371643-bib-0019"
+   ],
+   "sentence_id": "s2.p1.k5"
+  },
+  {
+   "marker": "2024",
+   "start": 2974,
+   "end": 2978,
+   "ref_ids": [
+    "brb371643-bib-0022"
+   ],
+   "sentence_id": "s2.p1.k6"
+  },
+  {
+   "marker": "2023",
+   "start": 3497,
+   "end": 3501,
+   "ref_ids": [
+    "brb371643-bib-0018"
+   ],
+   "sentence_id": "s2.p2.k3"
+  },
+  {
+   "marker": "2022",
+   "start": 3516,
+   "end": 3520,
+   "ref_ids": [
+    "brb371643-bib-0040"
+   ],
+   "sentence_id": "s2.p2.k3"
+  },
+  {
+   "marker": "2011",
+   "start": 3724,
+   "end": 3728,
+   "ref_ids": [
+    "brb371643-bib-0031"
+   ],
+   "sentence_id": "s2.p2.k4"
+  },
+  {
+   "marker": "2012",
+   "start": 4016,
+   "end": 4020,
+   "ref_ids": [
+    "brb371643-bib-0016"
+   ],
+   "sentence_id": "s2.p2.k6"
+  },
+  {
+   "marker": "2005",
+   "start": 4031,
+   "end": 4035,
+   "ref_ids": [
+    "brb371643-bib-0013"
+   ],
+   "sentence_id": "s2.p2.k6"
+  },
+  {
+   "marker": "2012",
+   "start": 4214,
+   "end": 4218,
+   "ref_ids": [
+    "brb371643-bib-0030"
+   ],
+   "sentence_id": "s2.p2.k7"
+  },
+  {
+   "marker": "2014",
+   "start": 4522,
+   "end": 4526,
+   "ref_ids": [
+    "brb371643-bib-0027"
+   ],
+   "sentence_id": "s2.p3.k2"
+  },
+  {
+   "marker": "2014",
+   "start": 4541,
+   "end": 4545,
+   "ref_ids": [
+    "brb371643-bib-0012"
+   ],
+   "sentence_id": "s2.p3.k2"
+  },
+  {
+   "marker": "2016",
+   "start": 4567,
+   "end": 4571,
+   "ref_ids": [
+    "brb371643-bib-0036"
+   ],
+   "sentence_id": "s2.p3.k2"
+  },
+  {
+   "marker": "2023",
+   "start": 4836,
+   "end": 4840,
+   "ref_ids": [
+    "brb371643-bib-0008"
+   ],
+   "sentence_id": "s2.p3.k3"
+  },
+  {
+   "marker": "2023",
+   "start": 4858,
+   "end": 4862,
+   "ref_ids": [
+    "brb371643-bib-0037"
+   ],
+   "sentence_id": "s2.p3.k3"
+  },
+  {
+   "marker": "2012",
+   "start": 5087,
+   "end": 5091,
+   "ref_ids": [
+    "brb371643-bib-0007"
+   ],
+   "sentence_id": "s2.p3.k4"
+  },
+  {
+   "marker": "2022",
+   "start": 5422,
+   "end": 5426,
+   "ref_ids": [
+    "brb371643-bib-0003"
+   ],
+   "sentence_id": "s2.p3.k6"
+  },
+  {
+   "marker": "2024",
+   "start": 5514,
+   "end": 5518,
+   "ref_ids": [
+    "brb371643-bib-0010"
+   ],
+   "sentence_id": "s2.p4.k1"
+  },
+  {
+   "marker": "2019",
+   "start": 6927,
+   "end": 6931,
+   "ref_ids": [
+    "brb371643-bib-0002"
+   ],
+   "sentence_id": "s2.p5.k2"
+  },
+  {
+   "marker": "2009",
+   "start": 8178,
+   "end": 8182,
+   "ref_ids": [
+    "brb371643-bib-0020"
+   ],
+   "sentence_id": "s5.p1.k1"
+  },
+  {
+   "marker": "2011",
+   "start": 10408,
+   "end": 10412,
+   "ref_ids": [
+    "brb371643-bib-0031"
+   ],
+   "sentence_id": "s9.p1.k4"
+  },
+  {
+   "marker": "2019",
+   "start": 12222,
+   "end": 12226,
+   "ref_ids": [
+    "brb371643-bib-0032"
+   ],
+   "sentence_id": "s13.p1.k7"
+  },
+  {
+   "marker": "2024",
+   "start": 12353,
+   "end": 12357,
+   "ref_ids": [
+    "brb371643-bib-0021"
+   ],
+   "sentence_id": "s13.p1.k8"
+  },
+  {
+   "marker": "2002",
+   "start": 13159,
+   "end": 13163,
+   "ref_ids": [
+    "brb371643-bib-0015"
+   ],
+   "sentence_id": "s13.p2.k3"
+  },
+  {
+   "marker": "2025",
+   "start": 16297,
+   "end": 16301,
+   "ref_ids": [
+    "brb371643-bib-0042"
+   ],
+   "sentence_id": "s19.p1.k3"
+  },
+  {
+   "marker": "2024",
+   "start": 16382,
+   "end": 16386,
+   "ref_ids": [
+    "brb371643-bib-0043"
+   ],
+   "sentence_id": "s19.p1.k4"
+  },
+  {
+   "marker": "2024",
+   "start": 25481,
+   "end": 25485,
+   "ref_ids": [
+    "brb371643-bib-0010"
+   ],
+   "sentence_id": "s48.p1.k1"
+  },
+  {
+   "marker": "2024",
+   "start": 25954,
+   "end": 25958,
+   "ref_ids": [
+    "brb371643-bib-0011"
+   ],
+   "sentence_id": "s48.p1.k2"
+  },
+  {
+   "marker": "2022",
+   "start": 26942,
+   "end": 26946,
+   "ref_ids": [
+    "brb371643-bib-0003"
+   ],
+   "sentence_id": "s49.p1.k3"
+  },
+  {
+   "marker": "2025",
+   "start": 27699,
+   "end": 27703,
+   "ref_ids": [
+    "brb371643-bib-0033"
+   ],
+   "sentence_id": "s49.p2.k1"
+  },
+  {
+   "marker": "2022",
+   "start": 28006,
+   "end": 28010,
+   "ref_ids": [
+    "brb371643-bib-0006"
+   ],
+   "sentence_id": "s49.p2.k1"
+  },
+  {
+   "marker": "2021",
+   "start": 28028,
+   "end": 28032,
+   "ref_ids": [
+    "brb371643-bib-0038"
+   ],
+   "sentence_id": "s49.p2.k1"
+  },
+  {
+   "marker": "2024",
+   "start": 29117,
+   "end": 29121,
+   "ref_ids": [
+    "brb371643-bib-0010"
+   ],
+   "sentence_id": "s49.p3.k4"
+  },
+  {
+   "marker": "2023",
+   "start": 29136,
+   "end": 29140,
+   "ref_ids": [
+    "brb371643-bib-0029"
+   ],
+   "sentence_id": "s49.p3.k4"
+  },
+  {
+   "marker": "2024",
+   "start": 30587,
+   "end": 30591,
+   "ref_ids": [
+    "brb371643-bib-0028"
+   ],
+   "sentence_id": "s53.p1.k3"
+  },
+  {
+   "marker": "2023",
+   "start": 30608,
+   "end": 30612,
+   "ref_ids": [
+    "brb371643-bib-0001"
+   ],
+   "sentence_id": "s53.p1.k3"
+  },
+  {
+   "marker": "2023",
+   "start": 30803,
+   "end": 30807,
+   "ref_ids": [
+    "brb371643-bib-0001"
+   ],
+   "sentence_id": "s53.p1.k4"
+  },
+  {
+   "marker": "1996",
+   "start": 30822,
+   "end": 30826,
+   "ref_ids": [
+    "brb371643-bib-0026"
+   ],
+   "sentence_id": "s53.p1.k4"
+  },
+  {
+   "marker": "2024",
+   "start": 30960,
+   "end": 30964,
+   "ref_ids": [
+    "brb371643-bib-0028"
+   ],
+   "sentence_id": "s53.p1.k5"
+  },
+  {
+   "marker": "2023",
+   "start": 30981,
+   "end": 30985,
+   "ref_ids": [
+    "brb371643-bib-0001"
+   ],
+   "sentence_id": "s53.p1.k5"
+  },
+  {
+   "marker": "2014",
+   "start": 31137,
+   "end": 31141,
+   "ref_ids": [
+    "brb371643-bib-0014"
+   ],
+   "sentence_id": "s53.p1.k5"
+  },
+  {
+   "marker": "2008",
+   "start": 31157,
+   "end": 31161,
+   "ref_ids": [
+    "brb371643-bib-0039"
+   ],
+   "sentence_id": "s53.p1.k5"
+  },
+  {
+   "marker": "2014",
+   "start": 31294,
+   "end": 31298,
+   "ref_ids": [
+    "brb371643-bib-0014"
+   ],
+   "sentence_id": "s53.p1.k6"
+  },
+  {
+   "marker": "2023",
+   "start": 31314,
+   "end": 31318,
+   "ref_ids": [
+    "brb371643-bib-0035"
+   ],
+   "sentence_id": "s53.p1.k6"
+  },
+  {
+   "marker": "2022",
+   "start": 31468,
+   "end": 31472,
+   "ref_ids": [
+    "brb371643-bib-0003"
+   ],
+   "sentence_id": "s53.p1.k7"
+  },
+  {
+   "marker": "2022",
+   "start": 31488,
+   "end": 31492,
+   "ref_ids": [
+    "brb371643-bib-0025"
+   ],
+   "sentence_id": "s53.p1.k7"
+  },
+  {
+   "marker": "2022",
+   "start": 31669,
+   "end": 31673,
+   "ref_ids": [
+    "brb371643-bib-0025"
+   ],
+   "sentence_id": "s53.p1.k7"
+  },
+  {
+   "marker": "1996",
+   "start": 32016,
+   "end": 32020,
+   "ref_ids": [
+    "brb371643-bib-0026"
+   ],
+   "sentence_id": "s53.p2.k2"
+  },
+  {
+   "marker": "2011",
+   "start": 32042,
+   "end": 32046,
+   "ref_ids": [
+    "brb371643-bib-0005"
+   ],
+   "sentence_id": "s53.p2.k2"
+  },
+  {
+   "marker": "2023",
+   "start": 32162,
+   "end": 32166,
+   "ref_ids": [
+    "brb371643-bib-0001"
+   ],
+   "sentence_id": "s53.p2.k3"
+  },
+  {
+   "marker": "2019",
+   "start": 32184,
+   "end": 32188,
+   "ref_ids": [
+    "brb371643-bib-0009"
+   ],
+   "sentence_id": "s53.p2.k3"
+  },
+  {
+   "marker": "2020",
+   "start": 32294,
+   "end": 32298,
+   "ref_ids": [
+    "brb371643-bib-0023"
+   ],
+   "sentence_id": "s53.p2.k3"
+  },
+  {
+   "marker": "2025",
+   "start": 32314,
+   "end": 32318,
+   "ref_ids": [
+    "brb371643-bib-0024"
+   ],
+   "sentence_id": "s53.p2.k3"
+  },
+  {
+   "marker": "2020",
+   "start": 32451,
+   "end": 32455,
+   "ref_ids": [
+    "brb371643-bib-0023"
+   ],
+   "sentence_id": "s53.p2.k3"
+  },
+  {
+   "marker": "2023",
+   "start": 33350,
+   "end": 33354,
+   "ref_ids": [
+    "brb371643-bib-0004"
+   ],
+   "sentence_id": "s53.p3.k3"
+  },
+  {
+   "marker": "2024",
+   "start": 33372,
+   "end": 33376,
+   "ref_ids": [
+    "brb371643-bib-0028"
+   ],
+   "sentence_id": "s53.p3.k3"
+  },
+  {
+   "marker": "2011",
+   "start": 33563,
+   "end": 33567,
+   "ref_ids": [
+    "brb371643-bib-0034"
+   ],
+   "sentence_id": "s53.p3.k4"
+  }
+ ],
+ "references": [
+  {
+   "ref_id": "brb371643-bib-0001",
+   "raw": "Agarwal, A., V.Gupta, P.Brahmbhatt, et al. 2023. “Amyloid‐Related Imaging Abnormalities in Alzheimer Disease Treated With Anti‐Amyloid‐β Therapy.” RadioGraphics43, no. 9: e230009. 10.1148/rg.230009.37651273PMC10715974",
+   "title": "Amyloid‐Related Imaging Abnormalities in Alzheimer Disease Treated With Anti‐Amyloid‐β Therapy",
+   "year": "2023",
+   "pmid": "37651273",
+   "doi": "10.1148/rg.230009",
+   "pmcid": "PMC10715974"
+  },
+  {
+   "ref_id": "brb371643-bib-0002",
+   "raw": "Andrews, J. S., U.Desai, N. Y.Kirson, M. L.Zichlin, D. E.Ball, and B. R.Matthews. 2019. “Disease Severity and Minimal Clinically Important Differences in Clinical Outcome Assessments for Alzheimer's Disease Clinical Trials.” Alzheimer's & Dementia5: 354–363. 10.1016/j.trci.2019.06.005.PMC669041531417957",
+   "title": "Disease Severity and Minimal Clinically Important Differences in Clinical Outcome Assessments for Alzheimer's Disease Clinical Trials",
+   "year": "2019",
+   "pmid": "31417957",
+   "doi": "10.1016/j.trci.2019.06.005",
+   "pmcid": "PMC6690415"
+  },
+  {
+   "ref_id": "brb371643-bib-0042",
+   "raw": "Asada, T., A.Thanasopoulou, P.Delmar, et al. 2025. “Japanese participant data from three gantenerumab trials in early Alzheimer's disease.” Alzheimer's & dementia: the journal of the Alzheimer's Association21, no. 4: e70192. 10.1002/alz.70192.PMC1204072040302041",
+   "title": "Japanese participant data from three gantenerumab trials in early Alzheimer's disease",
+   "year": "2025",
+   "pmid": "40302041",
+   "doi": "10.1002/alz.70192",
+   "pmcid": "PMC12040720"
+  },
+  {
+   "ref_id": "brb371643-bib-0003",
+   "raw": "Bateman, R. J., J.Cummings, S.Schobel, et al. 2022. “Gantenerumab: An Anti‐Amyloid Monoclonal Antibody With Potential Disease‐Modifying Effects in Early Alzheimer's Disease.” Alzheimer's Research & Therapy14, no. 1: 178. 10.1186/s13195-022-01110-8.PMC970741836447240",
+   "title": "Gantenerumab: An Anti‐Amyloid Monoclonal Antibody With Potential Disease‐Modifying Effects in Early Alzheimer's Disease",
+   "year": "2022",
+   "pmid": "36447240",
+   "doi": "10.1186/s13195-022-01110-8",
+   "pmcid": "PMC9707418"
+  },
+  {
+   "ref_id": "brb371643-bib-0004",
+   "raw": "Bateman, R. J., J.Smith, M. C.Donohue, et al. 2023. “Two Phase 3 Trials of Gantenerumab in Early Alzheimer's Disease.” New England Journal of Medicine389, no. 20: 1862–1876. 10.1056/nejmoa2304430.37966285PMC10794000",
+   "title": "Two Phase 3 Trials of Gantenerumab in Early Alzheimer's Disease",
+   "year": "2023",
+   "pmid": "37966285",
+   "doi": "10.1056/nejmoa2304430",
+   "pmcid": "PMC10794000"
+  },
+  {
+   "ref_id": "brb371643-bib-0005",
+   "raw": "Biffi, A., and S. M.Greenberg. 2011. “Cerebral Amyloid Angiopathy: A Systematic Review.” Journal of Clinical Neurology7, no. 1: 1. 10.3988/jcn.2011.7.1.1.21519520PMC3079153",
+   "title": "Cerebral Amyloid Angiopathy: A Systematic Review",
+   "year": "2011",
+   "pmid": "21519520",
+   "doi": "10.3988/jcn.2011.7.1.1",
+   "pmcid": "PMC3079153"
+  },
+  {
+   "ref_id": "brb371643-bib-0006",
+   "raw": "Bilgel, M., D. F.Wong, A. R.Moghekar, L.Ferrucci, and S. M.Resnick. 2022. “Causal Links Among Amyloid, Tau, and Neurodegeneration.” Brain Communications4, no. 4: fcac193. 10.1093/braincomms/fcac193.35938073PMC9345312",
+   "title": "Causal Links Among Amyloid, Tau, and Neurodegeneration",
+   "year": "2022",
+   "pmid": "35938073",
+   "doi": "10.1093/braincomms/fcac193",
+   "pmcid": "PMC9345312"
+  },
+  {
+   "ref_id": "brb371643-bib-0007",
+   "raw": "Bohrmann, B., K.Baumann, J.Benz, et al. 2012. “Gantenerumab: A Novel human Anti‐Aβ Antibody Demonstrates Sustained Cerebral Amyloid‐β Binding and Elicits Cell‐Mediated Removal of Human Amyloid‐β.” Journal of Alzheimer's Disease28, no. 1: 49–69. 10.3233/JAD-2011-110977.21955818",
+   "title": "Gantenerumab: A Novel human Anti‐Aβ Antibody Demonstrates Sustained Cerebral Amyloid‐β Binding and Elicits Cell‐Mediated Removal of Human Amyloid‐β",
+   "year": "2012",
+   "pmid": "21955818",
+   "doi": "10.3233/jad-2011-110977"
+  },
+  {
+   "ref_id": "brb371643-bib-0008",
+   "raw": "Boxer, A. L., and R.Sperling. 2023. “Accelerating Alzheimer's Therapeutic Development: The Past and Future of Clinical Trials.” Cell186, no. 22: 4757–4772. 10.1016/j.cell.2023.09.023.37848035PMC10625460",
+   "title": "Accelerating Alzheimer's Therapeutic Development: The Past and Future of Clinical Trials",
+   "year": "2023",
+   "pmid": "37848035",
+   "doi": "10.1016/j.cell.2023.09.023",
+   "pmcid": "PMC10625460"
+  },
+  {
+   "ref_id": "brb371643-bib-0009",
+   "raw": "Chantran, Y., J.Capron, S.Alamowitch, and P.Aucouturier. 2019. “Anti‐Aβ Antibodies and Cerebral Amyloid Angiopathy Complications.” Frontiers in Immunology10: 1534. 10.3389/fimmu.2019.01534.31333665PMC6620823",
+   "title": "Anti‐Aβ Antibodies and Cerebral Amyloid Angiopathy Complications",
+   "year": "2019",
+   "pmid": "31333665",
+   "doi": "10.3389/fimmu.2019.01534",
+   "pmcid": "PMC6620823"
+  },
+  {
+   "ref_id": "brb371643-bib-0010",
+   "raw": "De Almeida, A. M., M.Leite, L. M.Lopes, et al. 2024. “Gantenerumab for Early Alzheimer's Disease: A Systematic Review and Meta‐Analysis.” Expert Review of Neurotherapeutics24, no. 9: 929–936. 10.1080/14737175.2024.2367016.38879828",
+   "title": "Gantenerumab for Early Alzheimer's Disease: A Systematic Review and Meta‐Analysis",
+   "year": "2024",
+   "pmid": "38879828",
+   "doi": "10.1080/14737175.2024.2367016"
+  },
+  {
+   "ref_id": "brb371643-bib-0011",
+   "raw": "Digma, L. A., J. R.Winer, and M. D.Greicius. 2024. “Substantial Doubt Remains About the Efficacy of Anti‐Amyloid Antibodies.” Journal of Alzheimer's Disease97, no. 2: 567–572. 10.3233/JAD-231198.38250779",
+   "title": "Substantial Doubt Remains About the Efficacy of Anti‐Amyloid Antibodies",
+   "year": "2024",
+   "pmid": "38250779",
+   "doi": "10.3233/jad-231198"
+  },
+  {
+   "ref_id": "brb371643-bib-0012",
+   "raw": "Doody, R. S., R. G.Thomas, M.Farlow, et al. 2014. “Phase 3 Trials of Solanezumab for Mild‐to‐Moderate Alzheimer's Disease.” New England Journal of Medicine370, no. 4: 311–321. 10.1056/NEJMoa1312889.24450890",
+   "title": "Phase 3 Trials of Solanezumab for Mild‐to‐Moderate Alzheimer's Disease",
+   "year": "2014",
+   "pmid": "24450890",
+   "doi": "10.1056/nejmoa1312889"
+  },
+  {
+   "ref_id": "brb371643-bib-0013",
+   "raw": "Gauthier, S. G.2005. “Alzheimer's Disease: The Benefits of Early Treatment.” Supplement, European Journal of Neurology12, no. S3: 11–16. 10.1111/j.1468-1331.2005.01322.x.16144532",
+   "title": "Alzheimer's Disease: The Benefits of Early Treatment",
+   "year": "2005",
+   "pmid": "16144532",
+   "doi": "10.1111/j.1468-1331.2005.01322.x"
+  },
+  {
+   "ref_id": "brb371643-bib-0014",
+   "raw": "Hawkes, C. A., N.Jayakody, D. A.Johnston, I.Bechmann, and R. O.Carare. 2014. “Failure of Perivascular Drainage of β‐Amyloid in Cerebral Amyloid Angiopathy.” Brain Pathology24, no. 4: 396–403. 10.1111/bpa.12159.24946077PMC8029317",
+   "title": "Failure of Perivascular Drainage of β‐Amyloid in Cerebral Amyloid Angiopathy",
+   "year": "2014",
+   "pmid": "24946077",
+   "doi": "10.1111/bpa.12159",
+   "pmcid": "PMC8029317"
+  },
+  {
+   "ref_id": "brb371643-bib-0015",
+   "raw": "Higgins, J. P. T., and S. G.Thompson. 2002. “Quantifying Heterogeneity in a Meta‐Analysis.” Statistics in Medicine21, no. 11: 1539–1558. 10.1002/sim.1186.12111919",
+   "title": "Quantifying Heterogeneity in a Meta‐Analysis",
+   "year": "2002",
+   "pmid": "12111919",
+   "doi": "10.1002/sim.1186"
+  },
+  {
+   "ref_id": "brb371643-bib-0016",
+   "raw": "Jack, C. R., D. S.Knopman, Jr., S. D.Weigand, et al. 2012. “An Operational Approach to National Institute on Aging–Alzheimer's Association Criteria for Preclinical Alzheimer Disease.” Annals of Neurology71, no. 6: 765–775. 10.1002/ana.22628.22488240PMC3586223",
+   "title": "An Operational Approach to National Institute on Aging–Alzheimer's Association Criteria for Preclinical Alzheimer Disease",
+   "year": "2012",
+   "pmid": "22488240",
+   "doi": "10.1002/ana.22628",
+   "pmcid": "PMC3586223"
+  },
+  {
+   "ref_id": "brb371643-bib-0017",
+   "raw": "Janoutová, J., M.Kovalová, O.Machaczka, et al. 2021. “Risk Factors for Alzheimer's Disease: An Epidemiological Study.” Current Alzheimer Research18, no. 5: 372–379. 10.2174/1567205018666210820124135.34420505",
+   "title": "Risk Factors for Alzheimer's Disease: An Epidemiological Study",
+   "year": "2021",
+   "pmid": "34420505",
+   "doi": "10.2174/1567205018666210820124135"
+  },
+  {
+   "ref_id": "brb371643-bib-0018",
+   "raw": "Jucker, M., and L. C.Walker. 2023. “Alzheimer's Disease: From Immunotherapy to Immunoprevention.” Cell186, no. 20: 4260–4270. 10.1016/j.cell.2023.08.021.37729908PMC10578497",
+   "title": "Alzheimer's Disease: From Immunotherapy to Immunoprevention",
+   "year": "2023",
+   "pmid": "37729908",
+   "doi": "10.1016/j.cell.2023.08.021",
+   "pmcid": "PMC10578497"
+  },
+  {
+   "ref_id": "brb371643-bib-0019",
+   "raw": "Knopman, D. S., H.Amieva, R. C.Petersen, et al. 2021. “Alzheimer Disease.” Nature Reviews Disease Primers7, no. 1: 33. 10.1038/s41572-021-00269-y.PMC857419633986301",
+   "title": "Alzheimer Disease",
+   "year": "2021",
+   "pmid": "33986301",
+   "doi": "10.1038/s41572-021-00269-y",
+   "pmcid": "PMC8574196"
+  },
+  {
+   "ref_id": "brb371643-bib-0020",
+   "raw": "Liberati, A., D. G.Altman, J.Tetzlaff, et al. 2009. “The PRISMA Statement for Reporting Systematic Reviews and Meta‐Analyses of Studies That Evaluate Health Care Interventions: Explanation and Elaboration.” PLoS Medicine6, no. 7: e1000100. 10.1371/journal.pmed.1000100.19621070PMC2707010",
+   "title": "The PRISMA Statement for Reporting Systematic Reviews and Meta‐Analyses of Studies That Evaluate Health Care Interventions: Explanation and Elaboration",
+   "year": "2009",
+   "pmid": "19621070",
+   "doi": "10.1371/journal.pmed.1000100",
+   "pmcid": "PMC2707010"
+  },
+  {
+   "ref_id": "brb371643-bib-0021",
+   "raw": "McMaster University, Evidence Prime Inc . 2024. “GRADEpro GDT: GRADEpro Guideline Development Tool [software].” https://www.gradepro.org/.",
+   "title": "GRADEpro GDT: GRADEpro Guideline Development Tool [software]",
+   "year": "2024"
+  },
+  {
+   "ref_id": "brb371643-bib-0022",
+   "raw": "Office of the Commissioner . 2024. “Alzheimer's Disease.” U.S. Food And Drug Administration. https://www.fda.gov/consumers/health‐education‐resources/alzheimers‐disease.",
+   "title": "",
+   "year": "2024"
+  },
+  {
+   "ref_id": "brb371643-bib-0043",
+   "raw": "Neve, A., B.Das, J.Wojtowicz, et al. 2024. “Long‐Term Safety of Gantenerumab in Participants with Alzheimer's Disease: A Phase III, Double‐Blind, and Open‐Label Extension Study (Marguerite RoAD).” Journal of Alzheimer's disease: JAD101, no. 1: 353–367. 10.3233/JAD-240221.39177596PMC11380290",
+   "title": "Long‐Term Safety of Gantenerumab in Participants with Alzheimer's Disease: A Phase III, Double‐Blind, and Open‐Label Extension Study (Marguerite RoAD)",
+   "year": "2024",
+   "pmid": "39177596",
+   "doi": "10.3233/jad-240221",
+   "pmcid": "PMC11380290"
+  },
+  {
+   "ref_id": "brb371643-bib-0023",
+   "raw": "Pardridge, W. M.2020. “Treatment of Alzheimer's Disease and Blood–Brain Barrier Drug Delivery.” Pharmaceuticals13, no. 11: 394. 10.3390/ph13110394.33207605PMC7697739",
+   "title": "Treatment of Alzheimer's Disease and Blood–Brain Barrier Drug Delivery",
+   "year": "2020",
+   "pmid": "33207605",
+   "doi": "10.3390/ph13110394",
+   "pmcid": "PMC7697739"
+  },
+  {
+   "ref_id": "brb371643-bib-0024",
+   "raw": "Pedder, J. H., A. M.Sonabend, M. D.Cearns, et al. 2025. “Crossing the Blood–Brain Barrier: Emerging Therapeutic Strategies for Neurological Disease.” Lancet Neurology24, no. 3: 246–260. 10.1016/s1474-4422(24)00476-9.39862873PMC12242972",
+   "title": "Crossing the Blood–Brain Barrier: Emerging Therapeutic Strategies for Neurological Disease",
+   "year": "2025",
+   "pmid": "39862873",
+   "doi": "10.1016/s1474-4422(24)00476-9",
+   "pmcid": "PMC12242972"
+  },
+  {
+   "ref_id": "brb371643-bib-0025",
+   "raw": "Piazza, F., S. P.Caminiti, M.Zedde, et al. 2022. “Association of Microglial Activation With Spontaneous ARIA‐E and CSF Levels of Anti‐Aβ Autoantibodies.” Neurology99, no. 12: e1265–e1277. 10.1212/wnl.0000000000200892.35940900PMC9576297",
+   "title": "Association of Microglial Activation With Spontaneous ARIA‐E and CSF Levels of Anti‐Aβ Autoantibodies",
+   "year": "2022",
+   "pmid": "35940900",
+   "doi": "10.1212/wnl.0000000000200892",
+   "pmcid": "PMC9576297"
+  },
+  {
+   "ref_id": "brb371643-bib-0026",
+   "raw": "Prior, R., D.DʼUrso, R.Frank, I.Prikulis, and G.Pavlakovic. 1996. “Loss of Vessel Wall Viability in Cerebral Amyloid Angiopathy.” NeuroReport7, no. 2: 562–564. 10.1097/00001756-199601310-00044.8730829",
+   "title": "Loss of Vessel Wall Viability in Cerebral Amyloid Angiopathy",
+   "year": "1996",
+   "pmid": "8730829",
+   "doi": "10.1097/00001756-199601310-00044"
+  },
+  {
+   "ref_id": "brb371643-bib-0027",
+   "raw": "Salloway, S., R.Sperling, N. C.Fox, et al. 2014. “Two Phase 3 Trials of Bapineuzumab in Mild‐to‐Moderate Alzheimer's Disease.” New England Journal of Medicine370, no. 4: 322–333. 10.1056/NEJMoa1304839.24450891PMC4159618",
+   "title": "Two Phase 3 Trials of Bapineuzumab in Mild‐to‐Moderate Alzheimer's Disease",
+   "year": "2014",
+   "pmid": "24450891",
+   "doi": "10.1056/nejmoa1304839",
+   "pmcid": "PMC4159618"
+  },
+  {
+   "ref_id": "brb371643-bib-0028",
+   "raw": "Salloway, S., J.Wojtowicz, N.Voyle, et al. 2024. “Amyloid‐Related Imaging Abnormalities (ARIA) in Clinical Trials of Gantenerumab in Early Alzheimer Disease.” JAMA Neurology82, no. 1: 19–29. 10.1001/jamaneurol.2024.3937.PMC1157472139556389",
+   "title": "Amyloid‐Related Imaging Abnormalities (ARIA) in Clinical Trials of Gantenerumab in Early Alzheimer Disease",
+   "year": "2024",
+   "pmid": "39556389",
+   "doi": "10.1001/jamaneurol.2024.3937",
+   "pmcid": "PMC11574721"
+  },
+  {
+   "ref_id": "brb371643-bib-0029",
+   "raw": "Smith, J., M. C.Donohue, E.Gruendl, et al. 2023. “GRADUATE I and II: Findings of Two Phase III Randomized Placebo‐Controlled Studies Assessing the Efficacy and Safety of Subcutaneous Gantenerumab in Early Alzheimer's Disease (AD) (S26.010).” Supplement, Neurology100, no. 17 S2: 4285. 10.1212/wnl.0000000000203868.",
+   "title": "GRADUATE I and II: Findings of Two Phase III Randomized Placebo‐Controlled Studies Assessing the Efficacy and Safety of Subcutaneous Gantenerumab in Early Alzheimer's Disease (AD) (S26.010)",
+   "year": "2023",
+   "doi": "10.1212/wnl.0000000000203868"
+  },
+  {
+   "ref_id": "brb371643-bib-0030",
+   "raw": "Sperling, R., S.Salloway, D. J.Brooks, et al. 2012. “Amyloid‐Related Imaging Abnormalities in Patients With Alzheimer's Disease Treated With bapineuzumab: A Retrospective Analysis.” Lancet Neurology11, no. 3: 241–249. 10.1016/S1474-4422(12)70015-7.22305802PMC4063417",
+   "title": "Amyloid‐Related Imaging Abnormalities in Patients With Alzheimer's Disease Treated With bapineuzumab: A Retrospective Analysis",
+   "year": "2012",
+   "pmid": "22305802",
+   "doi": "10.1016/s1474-4422(12)70015-7",
+   "pmcid": "PMC4063417"
+  },
+  {
+   "ref_id": "brb371643-bib-0031",
+   "raw": "Sperling, R. A., P. S.Aisen, L. A.Beckett, et al. 2011. “Toward Defining the Preclinical Stages of Alzheimer's Disease: Recommendations From the National Institute on Aging‐Alzheimer's Association Workgroups on Diagnostic Guidelines for Alzheimer's Disease.” Alzheimer's & Dementia: The Journal of the Alzheimer's Association7, no. 3: 280–292. 10.1016/j.jalz.2011.03.003.PMC322094621514248",
+   "title": "Toward Defining the Preclinical Stages of Alzheimer's Disease: Recommendations From the National Institute on Aging‐Alzheimer's Association Workgroups on Diagnostic Guidelines for Alzheimer's Disease",
+   "year": "2011",
+   "pmid": "21514248",
+   "doi": "10.1016/j.jalz.2011.03.003",
+   "pmcid": "PMC3220946"
+  },
+  {
+   "ref_id": "brb371643-bib-0032",
+   "raw": "Sterne, J. A. C., J.Savovic, M. J.Page, et al. 2019. “RoB 2: A Revised Tool for Assessing Risk of Bias in Randomised Trials.” BMJ366: l4898.3146253110.1136/bmj.l4898",
+   "title": "RoB 2: A Revised Tool for Assessing Risk of Bias in Randomised Trials",
+   "year": "2019",
+   "pmid": "31462531",
+   "doi": "10.1136/bmj.l4898"
+  },
+  {
+   "ref_id": "brb371643-bib-0033",
+   "raw": "Tran, L., and Z. V.Tran. 2025. “Amyloid Hypothesis: 20 Years of Failure in Alzheimer's Research.” Supplement, Alzheimer's & Dementia20, no. S8: e095760. 10.1002/alz.095760.",
+   "title": "Amyloid Hypothesis: 20 Years of Failure in Alzheimer's Research",
+   "year": "2025",
+   "doi": "10.1002/alz.095760"
+  },
+  {
+   "ref_id": "brb371643-bib-0034",
+   "raw": "Uettwiller, F., E.Rigal, and C.Hoarau. 2011. “Infections Associated With Monoclonal Antibody and Fusion Protein Therapy in Humans.” mAbs3, no. 5: 461–466. 10.4161/mabs.3.5.16553.21822056PMC3225850",
+   "title": "Infections Associated With Monoclonal Antibody and Fusion Protein Therapy in Humans",
+   "year": "2011",
+   "pmid": "21822056",
+   "doi": "10.4161/mabs.3.5.16553",
+   "pmcid": "PMC3225850"
+  },
+  {
+   "ref_id": "brb371643-bib-0035",
+   "raw": "Ullah, R., and E. J.Lee. 2023. “Advances in Amyloid‐Β Clearance in the Brain and Periphery: Implications for Neurodegenerative Diseases.” Experimental Neurobiology32, no. 4: 216–246. 10.5607/en23014.37749925PMC10569141",
+   "title": "Advances in Amyloid‐Β Clearance in the Brain and Periphery: Implications for Neurodegenerative Diseases",
+   "year": "2023",
+   "pmid": "37749925",
+   "doi": "10.5607/en23014",
+   "pmcid": "PMC10569141"
+  },
+  {
+   "ref_id": "brb371643-bib-0036",
+   "raw": "Vandenberghe, R., J. O.Rinne, M.Boada, et al. 2016. “Bapineuzumab for Mild to Moderate Alzheimer's Disease in Two Global, Randomized, Phase 3 Trials.” Alzheimer's Research & Therapy8, no. 1: 18. 10.1186/s13195-016-0189-7.PMC486641527176461",
+   "title": "Bapineuzumab for Mild to Moderate Alzheimer's Disease in Two Global, Randomized, Phase 3 Trials",
+   "year": "2016",
+   "pmid": "27176461",
+   "doi": "10.1186/s13195-016-0189-7",
+   "pmcid": "PMC4866415"
+  },
+  {
+   "ref_id": "brb371643-bib-0037",
+   "raw": "van Dyck, C. H., C. J.Swanson, P.Aisen, et al. 2023. “Lecanemab in Early Alzheimer's Disease.” New England Journal of Medicine388, no. 1: 9–21. 10.1056/NEJMoa2212948.36449413",
+   "title": "Lecanemab in Early Alzheimer's Disease",
+   "year": "2023",
+   "pmid": "36449413",
+   "doi": "10.1056/nejmoa2212948"
+  },
+  {
+   "ref_id": "brb371643-bib-0038",
+   "raw": "Villegas, S., A.Roda, G.Serra‐Mir, L.Montoliu‐Gaya, and L.Tiessler. 2021. “Amyloid‐Beta Peptide and Tau Protein Crosstalk in Alzheimer's Disease.” Neural Regeneration Research17, no. 8: 1666–1674. 10.4103/1673-5374.332127.PMC882069635017413",
+   "title": "Amyloid‐Beta Peptide and Tau Protein Crosstalk in Alzheimer's Disease",
+   "year": "2021",
+   "pmid": "35017413",
+   "doi": "10.4103/1673-5374.332127",
+   "pmcid": "PMC8820696"
+  },
+  {
+   "ref_id": "brb371643-bib-0039",
+   "raw": "Weller, R. O., M.Subash, S. D.Preston, I.Mazanti, and R. O.Carare. 2008. “SYMPOSIUM: Clearance of Aβ From the Brain in Alzheimer's Disease: Perivascular Drainage of Amyloid‐β Peptides From the Brain and its Failure in Cerebral Amyloid Angiopathy and Alzheimer's Disease.” Brain Pathology18, no. 2: 253–266. 10.1111/j.1750-3639.2008.00133.x.18363936PMC8095597",
+   "title": "SYMPOSIUM: Clearance of Aβ From the Brain in Alzheimer's Disease: Perivascular Drainage of Amyloid‐β Peptides From the Brain and its Failure in Cerebral Amyloid Angiopathy and Alzheimer's Disease",
+   "year": "2008",
+   "pmid": "18363936",
+   "doi": "10.1111/j.1750-3639.2008.00133.x",
+   "pmcid": "PMC8095597"
+  },
+  {
+   "ref_id": "brb371643-bib-0040",
+   "raw": "Yarns, B. C., K. A.Holiday, D. M.Carlson, C. K.Cosgrove, and R. J.Melrose. 2022. “Pathophysiology of Alzheimer's Disease.” Psychiatric Clinics of North America45, no. 4: 663–676. 10.1016/j.psc.2022.07.003.36396271",
+   "title": "Pathophysiology of Alzheimer's Disease",
+   "year": "2022",
+   "pmid": "36396271",
+   "doi": "10.1016/j.psc.2022.07.003"
+  },
+  {
+   "ref_id": "brb371643-bib-0041",
+   "raw": "Zheng, Q., and X.Wang. 2025. “Alzheimer's Disease: Insights Into Pathology, Molecular Mechanisms, and Therapy.” Protein & Cell16, no. 2: 83–120. 10.1093/procel/pwae026.38733347PMC11786724",
+   "title": "Alzheimer's Disease: Insights Into Pathology, Molecular Mechanisms, and Therapy",
+   "year": "2025",
+   "pmid": "38733347",
+   "doi": "10.1093/procel/pwae026",
+   "pmcid": "PMC11786724"
+  }
+ ]
+}

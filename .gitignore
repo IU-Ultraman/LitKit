@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+.pytest_cache/
+.ruff_cache/
+dist/
+
+# Annotated datasets and full texts stay out of git (may contain copyrighted PDFs / unpublished labels).
+data/benchmarks/*
+!data/benchmarks/.gitkeep
+runs/

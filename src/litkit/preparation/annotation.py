@@ -11,3 +11,15 @@ class Annotator(Protocol):
     name: str  # recorded as provenance.producer so annotators can be compared
 
     def annotate(self, document: Document) -> Annotations: ...
+
+
+# --- Shared implementations (stubs: raise NotImplementedError until written) ---------------
+
+
+class PubTatorAnnotator:
+    """Entities (genes, diseases, chemicals, ...) from PubTator3, located in the document."""
+
+    name = "pubtator3"
+
+    def annotate(self, document: Document) -> Annotations:
+        raise NotImplementedError

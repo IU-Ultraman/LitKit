@@ -8,5 +8,6 @@ supplementary files, and turn them into Documents that LLMs / VLMs can read.
 
 Each file also holds the implementations every pipeline needs (stubs for now, raising
 NotImplementedError): search: PubMedSearcher, EuropePMCSearcher, ArxivSearcher,
-RisImporter; retrieval: EuropePMCRetriever (open access); parsing: JatsParser, PdfParser.
+RisImporter; retrieval: EuropePMCRetriever (open access); parsing: JatsParser, PdfParser;
+annotation: PubTatorAnnotator.
 """

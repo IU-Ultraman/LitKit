@@ -72,3 +72,16 @@ def normalize(
         expect=Grounding,
         validate=lambda m, g: check_grounding(g, m, set(normalizer.vocabularies), doc(m)),
     )
+
+
+# --- Shared implementations (stubs: raise NotImplementedError until written) ---------------
+
+
+class OLSNormalizer:
+    """EBI Ontology Lookup Service search, restricted to the given ontologies (e.g. MONDO, CHEBI)."""
+
+    def __init__(self, vocabularies: set[str]):
+        self.vocabularies = set(vocabularies)
+
+    def normalize(self, mention: ConceptMention, document: Document | None) -> Grounding:
+        raise NotImplementedError

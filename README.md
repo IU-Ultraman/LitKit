@@ -99,6 +99,9 @@ classifier, an ontology normalizer, ...).
   with sections, paragraphs, sentences, table rows, citation markers and the bibliography,
   all as offsets into that text (see [Documents and evidence](#documents-and-evidence)).
   JATS XML and PDF parsers are shared here (in `parsing.py`; stubs for now).
+- **Annotation** (optional). An `Annotator` adds sentences and entities to a `Document`,
+  as input to extraction and normalization. A PubTator3 annotator is shared here (in
+  `annotation.py`; a stub for now).
 
 ### 2 Classification: one framework for every labelling task
 
@@ -143,7 +146,8 @@ A `Normalizer` takes a `ConceptMention` (the wording and where it occurs) and re
 good enough. The selected concept must be one of the candidates. A concept chosen by a
 rule or a person is first added as a candidate, with its `source` recorded. One
 normalizer may search several vocabularies (`vocabularies`), for example UBERON, GO and
-MONDO by mention type.
+MONDO by mention type. An Ontology Lookup Service normalizer (`OLSNormalizer`) is shared
+here (a stub for now).
 
 ---
 
@@ -385,8 +389,8 @@ These adapters move into the pipelines when they adopt LitKit.
 | Human review: review items, judgments, final results for every output kind                           | done                                                 |
 | Evaluation: benchmark format, metrics, scoring for all four modules                                  | done (preparation: counts only)                      |
 | Conformance with PRISMA-ARP and ad-kg samples                                                        | done (adapters live in `tests/conformance/` for now) |
-| Shared preparation implementations (searchers, RIS importer, Europe PMC retriever, JATS / PDF parsers, `deduplicate`) | stubs (`NotImplementedError`); to be written       |
-| **Reference implementations** (classifiers, extractors, normalizers) | **not yet**: the module owners' next deliverable     |
+| Shared implementations (searchers, RIS importer, Europe PMC retriever, JATS / PDF parsers, `deduplicate`, PubTator annotator, OLS normalizer) | stubs (`NotImplementedError`); to be written       |
+| **Reference implementations** (classifiers, extractors) | **not yet**: the module owners' next deliverable     |
 | Real benchmark datasets from the group's annotated reviews                                           | not yet (`data/example/` is synthetic)               |
 
 **Next, by module owner.** Each owner wraps the approaches the group already has behind
@@ -422,7 +426,7 @@ src/litkit/
 │                       #   and the shared implementations of each step)
 ├── classification/     # 2: Classifier, classify, check, check_labels, check_evidence
 ├── extraction/         # 3: extractors, extract, extract_assertions, check_record(s), check_assertion
-├── normalization/      # 4: Normalizer, normalize, check_grounding
+├── normalization/      # 4: Normalizer, normalize, check_grounding; OLSNormalizer (shared stub)
 ├── review/             # review items, judgments, finalize, finalize_classification
 ├── evaluation/         # benchmark loader, metrics, one scoring file per module
 └── config/             # model registry and providers

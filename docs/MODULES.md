@@ -4,20 +4,21 @@ Each owner's first deliverable: wrap the approaches the group already has behind
 module interface, build or convert a benchmark, compare them with the module's evaluation
 function, and recommend one default.
 
-Status: **done** = implemented and tested; **interface** = Protocol only; **stub** = planned function, raises NotImplementedError.
+Status: **done** = implemented and tested; **interface** = Protocol only; **stub** = planned function, raises NotImplementedError;
+**shared stub(s)** = implementations every pipeline uses, in the step's file, raising NotImplementedError until written.
 
 ## 1 Literature search and preparation — owner: TBD
 
 | Part                                  | Interface / function                                                                                                                                    | Status                |
 | ------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------- |
-| Search                                | `Searcher.search(query, max_results, date_from, date_to, filters) -> SearchResult`; step `search` + `check_search_result`                               | interface; step done  |
-| Manual searches (Embase, WoS exports) | `SearchImporter.load(...) -> SearchResult`                                                                                                              | interface             |
+| Search                                | `Searcher.search(query, max_results, date_from, date_to, filters) -> SearchResult`; step `search` + `check_search_result`; shared `PubMedSearcher`, `EuropePMCSearcher`, `ArxivSearcher` | interface; step done; shared stubs |
+| Manual searches (Embase, WoS exports) | `SearchImporter.load(...) -> SearchResult`; shared `RisImporter` | interface; shared stub |
 | Query generation                      | `QueryGenerator.generate(question, source, leads) -> str`                                                                                               | interface             |
 | Deduplication                         | `deduplicate(papers) -> DedupResult` (kept records + what merged into them)                                                                             | stub                  |
 | Snowballing                           | `snowball(included, refs, run_id) -> (citations, reference leads)`                                                                                      | done                  |
-| Retrieval                             | `Retriever.retrieve`, `retrieve_with_fallbacks`, `register_upload`, `mark_not_retrieved`; step `retrieve`                                               | done (no sources yet) |
-| Parsing                               | `Parser.parse(RetrievalResult) -> Document` incl. supplements and tables; step `parse` + `check_parse`                                                  | interface; step done  |
-| Annotation                            | `Annotator.annotate(Document) -> Annotations`                                                                                                           | interface             |
+| Retrieval                             | `Retriever.retrieve`, `retrieve_with_fallbacks`, `register_upload`, `mark_not_retrieved`; step `retrieve`; shared `EuropePMCRetriever` (open access) | done; shared stub |
+| Parsing                               | `Parser.parse(RetrievalResult) -> Document` incl. supplements and tables; step `parse` + `check_parse`; shared `JatsParser`, `PdfParser` | interface; step done; shared stubs |
+| Annotation                            | `Annotator.annotate(Document) -> Annotations`; shared `PubTatorAnnotator` | interface; shared stub |
 | Evaluation                            | `summarize_preparation` (hits, records, duplicates removed, retrieval and parse rates); parse fidelity and search recall need gold data not yet defined | done (counts)         |
 
 ## 2 Classification — owner: TBD
@@ -50,7 +51,7 @@ the decisions they combined in `Classification.components`.
 
 | Part       | Interface / function                                                                                                  | Status               |
 | ---------- | --------------------------------------------------------------------------------------------------------------------- | -------------------- |
-| Normalizer | `Normalizer.normalize(mention, document) -> Grounding`, declares `vocabularies`; step `normalize` + `check_grounding` | interface; step done |
+| Normalizer | `Normalizer.normalize(mention, document) -> Grounding`, declares `vocabularies`; step `normalize` + `check_grounding`; shared `OLSNormalizer` | interface; step done; shared stub |
 | Evaluation | `score_normalization` (accuracy, top-k candidate recall, resolved rate, coverage, missing / spurious)                 | done                 |
 
 ## Shared layer — owner: TBD

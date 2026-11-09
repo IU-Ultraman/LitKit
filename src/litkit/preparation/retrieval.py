@@ -116,3 +116,15 @@ def retrieve(papers: list[Paper], retrievers: list[Retriever], out_dir: Path, *,
         call=lambda p: retrieve_with_fallbacks(p, retrievers, out_dir, run_id),
         expect=RetrievalResult, validate=validate,
     )
+
+
+# --- Shared implementations (stubs: raise NotImplementedError until written) ---------------
+
+
+class EuropePMCRetriever:
+    """Open-access JATS XML from Europe PMC by PMCID (looked up from PMID / DOI when missing)."""
+
+    name = "europepmc"
+
+    def retrieve(self, paper: Paper, out_dir: Path) -> RetrievalAttempt:
+        raise NotImplementedError

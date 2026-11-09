@@ -6,10 +6,7 @@ supplementary files, and turn them into Documents that LLMs / VLMs can read.
     parsing     Parser: RetrievalResult -> Document
     annotation  Annotator: Document -> Annotations (sentences, entities)
 
-Implementations every pipeline needs (stubs for now, raising NotImplementedError):
-
-    searchers   PubMedSearcher, EuropePMCSearcher, ArxivSearcher
-    importers   RisImporter
-    retrievers  EuropePMCRetriever (open access)
-    parsers     JatsParser, PdfParser
+Each file also holds the implementations every pipeline needs (stubs for now, raising
+NotImplementedError): search: PubMedSearcher, EuropePMCSearcher, ArxivSearcher,
+RisImporter; retrieval: EuropePMCRetriever (open access); parsing: JatsParser, PdfParser.
 """

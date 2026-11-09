@@ -86,19 +86,19 @@ classifier, an ontology normalizer, ...).
   Web of Science) are imported with a `SearchImporter`. `deduplicate` merges records of
   the same paper and reports which records were merged. `snowball` follows the
   references of included papers. Searchers and importers every pipeline needs are shared
-  here (`searchers.py`: PubMed, Europe PMC, arXiv; `importers.py`: RIS), as is
-  `deduplicate`; all are stubs for now. A pipeline adds its own for other sources.
+  here, in `search.py` with `deduplicate` (PubMed, Europe PMC and arXiv searchers, RIS
+  importer); all are stubs for now. A pipeline adds its own for other sources.
 - **Retrieval.** A `Retriever` fetches the full text (and supplementary files) from one
   source. `retrieve_with_fallbacks` tries sources in order and keeps every attempt. A
   paper no source can provide becomes `needs_upload`, and a person uploads it
   (`register_upload`). The open-access retriever every pipeline needs is shared here
-  (`retrievers.py`: Europe PMC; a stub for now). Other sources are supplied by a pipeline;
+  (in `retrieval.py`: Europe PMC; a stub for now). Other sources are supplied by a pipeline;
   the default policy is open access only, and institutional-access sources are opt-in per
   pipeline.
 - **Parsing.** A `Parser` turns the retrieved file into a `Document`: one canonical text
   with sections, paragraphs, sentences, table rows, citation markers and the bibliography,
   all as offsets into that text (see [Documents and evidence](#documents-and-evidence)).
-  JATS XML and PDF parsers are shared here (`parsers.py`; stubs for now).
+  JATS XML and PDF parsers are shared here (in `parsing.py`; stubs for now).
 
 ### 2 Classification: one framework for every labelling task
 
@@ -418,8 +418,8 @@ src/litkit/
 ├── llm.py              # LLMClient protocol, OpenRouterClient, CostLedger, model registry access
 ├── results.py          # StepResult, Failure, WithLeads and the shared step runner
 ├── compare.py          # value comparators shared by review and evaluation
-├── preparation/        # 1: search.py, retrieval.py, parsing.py, annotation.py (interfaces, entry points);
-│                       #   searchers.py, importers.py, retrievers.py, parsers.py (shared implementations)
+├── preparation/        # 1: search.py, retrieval.py, parsing.py, annotation.py (interfaces, entry points,
+│                       #   and the shared implementations of each step)
 ├── classification/     # 2: Classifier, classify, check, check_labels, check_evidence
 ├── extraction/         # 3: extractors, extract, extract_assertions, check_record(s), check_assertion
 ├── normalization/      # 4: Normalizer, normalize, check_grounding

@@ -8,7 +8,7 @@ from __future__ import annotations
 
 from typing import Protocol
 
-from litkit.results import StepResult, WithLeads, run_step
+from litkit.results import Failure, StepResult, WithLeads, run_step
 from litkit.schemas import Classification, ClassificationTask, Document, Paper
 
 
@@ -93,10 +93,12 @@ def classify(
     run_id: str,
     documents: dict[str, Document] | None = None,
 ) -> StepResult[Classification]:
-    """Classify each paper with an injected Classifier. documents: by paper_id; a paper
-    without one is passed with document None (the classifier may decide from metadata,
-    or raise). Every decision is checked: check (task rules), check_evidence, run_id."""
+    """Classify each paper with an injected Classifier. documents: by paper_id, of kind
+    task.input; a paper whose document is of another kind becomes an "input" failure. A
+    paper without one is passed with document None (the classifier may decide from
+    metadata, or raise). Every decision is checked: check (task rules), check_evidence, run_id."""
     documents = documents or {}
+    wrong = [p for p in papers if p.paper_id in documents and documents[p.paper_id].kind != task.input]
 
     def validate(paper: Paper, c: Classification) -> None:
         if c.paper_id != paper.paper_id:
@@ -104,9 +106,15 @@ def classify(
         check(c, task)
         check_evidence(c, documents.get(paper.paper_id))
 
-    return run_step(
-        "classify", run_id, papers,
+    out = run_step(
+        "classify", run_id, [p for p in papers if p not in wrong],
         key=lambda p: p.paper_id,
         call=lambda p: classifier.classify(p, documents.get(p.paper_id), task),
         expect=Classification, validate=validate,
     )
+    out.failures[:0] = [
+        Failure(item_id=p.paper_id, stage="input", error_type="WrongDocumentKind",
+                message=f"document is {documents[p.paper_id].kind}, task {task.task_id} reads {task.input}")
+        for p in wrong
+    ]
+    return out

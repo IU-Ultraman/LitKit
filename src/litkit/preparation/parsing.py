@@ -22,10 +22,11 @@ class Parser(Protocol):
         ...
 
 
-def check_parse(doc: Document, result: RetrievalResult) -> None:
+def check_parse(doc: Document, result: RetrievalResult, parser: Parser | None = None) -> None:
     """Raise ValueError unless the Document is a full text of the retrieved paper, parsed
-    from its main file (source_sha256 = the main file's sha256). Structure, offsets and
-    citations are checked by Document itself."""
+    from its main file (source_sha256 and provenance.input_hash = the main file's sha256)
+    and, when the parser is given, records that parser's name and version. Structure,
+    offsets and citations are checked by Document itself."""
     if doc.paper_id != result.paper_id:
         raise ValueError(f"document is for {doc.paper_id}, not {result.paper_id}")
     if doc.kind != "fulltext":
@@ -33,6 +34,11 @@ def check_parse(doc: Document, result: RetrievalResult) -> None:
     main = result.main
     if main is None or doc.source_sha256 != main.sha256:
         raise ValueError(f"source_sha256 {doc.source_sha256} is not the main file's {main.sha256 if main else None}")
+    if doc.provenance.input_hash != main.sha256:
+        raise ValueError(f"provenance.input_hash {doc.provenance.input_hash} is not the main file's {main.sha256}")
+    if parser is not None and (doc.parser, doc.parser_version) != (parser.name, parser.version):
+        raise ValueError(f"document says parser {doc.parser} {doc.parser_version}, "
+                         f"not {parser.name} {parser.version}")
 
 
 def parse(results: list[RetrievalResult], parser: Parser, *, run_id: str) -> StepResult[Document]:
@@ -40,7 +46,7 @@ def parse(results: list[RetrievalResult], parser: Parser, *, run_id: str) -> Ste
     (not retrieved, other format) becomes an "input" failure, so nothing is silently dropped."""
     takes = [r for r in results if r.status == "retrieved" and r.main and r.main.format in parser.formats]
     out = run_step("parse", run_id, takes, key=lambda r: r.paper_id, call=parser.parse, expect=Document,
-                   validate=lambda r, d: check_parse(d, r))
+                   validate=lambda r, d: check_parse(d, r, parser))
     skipped = [r for r in results if r not in takes]
     out.failures[:0] = [
         Failure(item_id=r.paper_id, stage="input", error_type="NotParseable",

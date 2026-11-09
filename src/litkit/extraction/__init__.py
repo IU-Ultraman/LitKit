@@ -148,8 +148,9 @@ def extract(
     annotations: dict[str, Annotations] | None = None,
 ) -> StepResult[ExtractionRecord]:
     """Fill the form for each document with an injected FormExtractor. Each record is
-    checked (check_record); then each document's valid records as a set (check_records):
-    if the set breaks the form, that document's records all become one failure."""
+    checked (check_record); then each document's valid records as a set (check_records),
+    also when the extractor returned none: if the set breaks the form (e.g. a required
+    field has no record), that document's records all become one failure."""
     if form.status != "confirmed":
         raise ValueError(f"form {form.form_id} v{form.version} is not confirmed; confirm it before extracting")
     annotations = annotations or {}
@@ -163,10 +164,13 @@ def extract(
     by_doc: dict[str, list[ExtractionRecord]] = defaultdict(list)
     for r in result.outputs:
         by_doc[r.document_id].append(r)
-    kept = []
-    for doc_id, records in by_doc.items():
+    kept, failed = [], {f.item_id for f in result.failures}
+    for doc_id, doc in docs.items():
+        records = by_doc.get(doc_id, [])
+        if not records and doc_id in failed:
+            continue  # already a failure; nothing came back to check as a set
         try:
-            check_records(records, form, docs[doc_id])
+            check_records(records, form, doc)
             kept.extend(records)
         except ValueError as e:
             result.failures.append(Failure(item_id=doc_id, stage="validation", error_type="ValueError",

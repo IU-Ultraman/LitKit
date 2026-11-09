@@ -29,11 +29,14 @@ def retrieve_with_fallbacks(
     paper: Paper, retrievers: list[Retriever], out_dir: Path, run_id: str
 ) -> RetrievalResult:
     """Try the sources in order and keep every attempt. Only when all of them fail
-    does the paper become needs_upload."""
+    does the paper become needs_upload. An attempt for another paper or naming another
+    source is recorded as an error of that retriever; its files are not used."""
     attempts: list[RetrievalAttempt] = []
     for r in retrievers:
         try:
             attempt = r.retrieve(paper, out_dir)
+            if (attempt.paper_id, attempt.source) != (paper.paper_id, r.name):
+                raise ValueError(f"{r.name} returned an attempt for {attempt.paper_id} from {attempt.source!r}")
         except Exception as e:  # noqa: BLE001 -- one broken source must not stop the others
             attempt = RetrievalAttempt(
                 paper_id=paper.paper_id,

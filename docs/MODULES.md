@@ -25,7 +25,7 @@ Status: **done** = implemented and tested; **interface** = Protocol only; **stub
 
 | Part                       | Interface / function                                                                                | Status    |
 | -------------------------- | --------------------------------------------------------------------------------------------------- | --------- |
-| Classifier                 | `Classifier.classify(paper, document, task) -> Classification`                                      | interface |
+| Classifier                 | `Classifier.classify(paper, document, task) -> Classification \| WithLeads[Classification]`                                      | interface |
 | Task contract              | `ClassificationTask` (labels, multi_label, criteria, abstain label, reasons required)               | done      |
 | Metadata-only decisions    | `Classification.document_id = None` (e.g. PubMed publication types)                                 | done      |
 | Validation                 | `check(classification, task)`, `check_labels`, `check_evidence`                                     | done      |
@@ -42,8 +42,8 @@ the decisions they combined in `Classification.components`.
 | Part         | Interface / function                                                                                                                                                       | Status               |
 | ------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------- |
 | Form design  | `FormDesigner.draft(instructions, samples) -> ExtractionForm` (draft -> confirmed)                                                                                         | interface            |
-| Form filling | `FormExtractor.extract(document, form, annotations) -> list[ExtractionRecord]`; step `extract` + `check_record` / `check_records` (cardinality, required fields, evidence) | interface; step done |
-| Findings     | `AssertionExtractor.extract(document, annotations) -> list[EvidenceAssertion]`; step `extract_assertions` + `check_assertion`                                              | interface; step done |
+| Form filling | `FormExtractor.extract(document, form, annotations) -> list[ExtractionRecord] \| WithLeads[...]`; step `extract` + `check_record` / `check_records` (cardinality, required fields, evidence) | interface; step done |
+| Findings     | `AssertionExtractor.extract(document, annotations) -> list[EvidenceAssertion] \| WithLeads[...]`; step `extract_assertions` + `check_assertion`                                              | interface; step done |
 | Verification | `Verifier.verify(document, assertions)`                                                                                                                                    | interface            |
 | Evaluation   | `score_extraction` (field P/R/F1, maximum matching, replaceable `compare` / `match`, evidence match)                                                                       | done                 |
 
@@ -51,7 +51,7 @@ the decisions they combined in `Classification.components`.
 
 | Part       | Interface / function                                                                                                  | Status               |
 | ---------- | --------------------------------------------------------------------------------------------------------------------- | -------------------- |
-| Normalizer | `Normalizer.normalize(mention, document) -> Grounding`, declares `vocabularies`; step `normalize` + `check_grounding`; shared `OLSNormalizer` | interface; step done; shared stub |
+| Normalizer | `Normalizer.normalize(mention, document) -> Grounding \| WithLeads[Grounding]`, declares `vocabularies`; step `normalize` + `check_grounding`; shared `OLSNormalizer` | interface; step done; shared stub |
 | Evaluation | `score_normalization` (accuracy, top-k candidate recall, resolved rate, coverage, missing / spurious)                 | done                 |
 
 ## Shared layer — owner: TBD

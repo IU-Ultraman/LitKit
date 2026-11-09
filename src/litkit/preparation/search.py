@@ -104,12 +104,13 @@ def search(
     filters: dict[str, str] | None = None,
 ) -> StepResult[SearchResult]:
     """Run one query with an injected Searcher (PubMed, Europe PMC, ...). The SearchRun
-    must record this query, its limits and run_id."""
+    must record this searcher's source, the query, its limits, filters and run_id."""
 
     def validate(_: str, r: SearchResult) -> None:
         check_run_id(r.run, run_id)
-        if (r.run.query, r.run.date_from, r.run.date_to) != (query, date_from, date_to):
-            raise ValueError("SearchRun does not record the query and date limits it was run with")
+        if (r.run.source, r.run.query, r.run.date_from, r.run.date_to, r.run.filters) != (
+                searcher.source, query, date_from, date_to, filters or {}):
+            raise ValueError("SearchRun does not record the source, query, date limits and filters it was run with")
         check_search_result(r)
 
     return run_step(

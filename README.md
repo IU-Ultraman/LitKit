@@ -192,7 +192,7 @@ implementation, in; a `StepResult` out.
 ```python
 result = classify(papers, task, MyClassifier(client), run_id="run-7", documents=docs)
 result.outputs              # outputs that passed validation
-result.failures             # one per item: input not usable, implementation raised, or output invalid
+result.failures             # per item, one or more: input not usable, implementation raised, or output invalid
                             #   (the rejected output is kept as JSON for debugging)
 result.leads                # search leads the implementation returned
 result.raise_for_failures() # only if you want to stop on the first problem

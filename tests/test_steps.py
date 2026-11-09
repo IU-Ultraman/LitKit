@@ -165,7 +165,8 @@ def test_retrieve_and_parse(tmp_path):
         def parse(self, result: RetrievalResult) -> Document:
             d = doc_of(P1)
             return d.model_copy(update={"kind": "fulltext", "parser": "jats", "parser_version": "1",
-                                        "source_sha256": self.sha, "provenance": prov(RUN)})
+                                        "source_sha256": self.sha,
+                                        "provenance": prov(RUN).model_copy(update={"input_hash": self.sha})})
 
     parsed = parse(got.outputs, Jats("a" * 64), run_id=RUN)
     assert [d.paper_id for d in parsed.outputs] == ["p1"]
@@ -289,3 +290,86 @@ def test_normalize_step_and_grounding_rules():
     human = hp.model_copy(update={"source": "human"})
     g = r.outputs[0].model_copy(update={"candidates": [mondo, human], "selected": human})
     check_grounding(g, mentions[0])
+
+
+# --- what each step checks about its implementation's output ------------------------------
+
+
+def test_extract_checks_a_document_that_got_no_records():
+    form = ExtractionForm(form_id="f", version=1, status="confirmed",
+                          fields=[ExtractionField(name="n", description="sample size", type="number", required=True)])
+
+    class Nothing:
+        strategy = "nothing"
+
+        def extract(self, document, form, annotations):
+            return []
+
+    res = extract([doc_of(P1)], form, Nothing(), run_id=RUN)
+    assert res.outputs == [] and "required field 'n' has no record" in res.failures[0].message
+
+
+def test_retrieve_rejects_an_attempt_for_another_paper(tmp_path):
+    class Wrong:
+        name = "pmc-oa"
+
+        def retrieve(self, paper, out_dir):
+            from litkit.schemas import RetrievalAttempt
+            main = Artifact(role="main", format="jats-xml", path="p2.xml", sha256="a" * 64)
+            return RetrievalAttempt(paper_id="p2", source=self.name, status="retrieved", artifacts=[main],
+                                    provenance=prov(RUN))
+
+    [r] = retrieve([P1], [Wrong()], tmp_path, run_id=RUN).outputs
+    assert r.status == "needs_upload" and r.attempts[0].status == "error" and "p2" in r.attempts[0].detail
+
+
+def test_parse_checks_parser_name_version_and_input_hash():
+    main = Artifact(role="main", format="jats-xml", path="p1.xml", sha256="a" * 64)
+    retrieved = RetrievalResult(paper_id="p1", status="retrieved", source="pmc-oa", artifacts=[main],
+                                provenance=prov(RUN))
+
+    class Jats:
+        name, version, formats = "jats", "2", {"jats-xml"}
+
+        def __init__(self, **update):
+            self.update = update
+
+        def parse(self, result):
+            ok = {"kind": "fulltext", "parser": "jats", "parser_version": "2", "source_sha256": "a" * 64,
+                  "provenance": prov(RUN).model_copy(update={"input_hash": "a" * 64})}
+            return doc_of(P1).model_copy(update=ok | self.update)
+
+    assert len(parse([retrieved], Jats(), run_id=RUN).outputs) == 1
+    assert "not jats 2" in parse([retrieved], Jats(parser_version="1"), run_id=RUN).failures[0].message
+    assert "input_hash" in parse([retrieved], Jats(provenance=prov(RUN)), run_id=RUN).failures[0].message
+
+
+def test_classify_rejects_a_document_of_the_wrong_kind(screening_task):
+    task = screening_task.model_copy(update={"input": "abstract", "reasons_required_for": []})
+    fulltext = doc_of(P1).model_copy(update={"kind": "fulltext", "parser_version": "1"})
+
+    class Never:
+        strategy = "never"
+
+        def classify(self, paper, document, task):
+            raise AssertionError("must not be called")
+
+    res = classify([P1], task, Never(), run_id=RUN, documents={"p1": fulltext})
+    assert [(f.item_id, f.stage, f.error_type) for f in res.failures] == [("p1", "input", "WrongDocumentKind")]
+
+
+def test_search_run_must_record_its_source_and_filters():
+    class Fake:
+        source = "pubmed"
+
+        def __init__(self, source, filters):
+            self.run_source, self.run_filters = source, filters
+
+        def search(self, query, max_results, date_from=None, date_to=None, filters=None):
+            run = SearchRun(source=self.run_source, query=query, run_at=date(2026, 1, 1), n_results=0,
+                            paper_ids=[], filters=self.run_filters, provenance=prov(RUN))
+            return SearchResult(run=run, papers=[])
+
+    assert not search("q", Fake("pubmed", {"lang": "en"}), 5, run_id=RUN, filters={"lang": "en"}).failures
+    assert search("q", Fake("embase", {}), 5, run_id=RUN).failures
+    assert search("q", Fake("pubmed", {}), 5, run_id=RUN, filters={"lang": "en"}).failures
